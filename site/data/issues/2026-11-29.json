@@ -1,0 +1,744 @@
+{
+  "date": "2026-11-29",
+  "issueNo": 42,
+  "title": "Spain's snap election, a WA quake swarm and Nvidia's Asian pause",
+  "createdAt": "2026-11-29T06:54:38+11:00",
+  "stories": [
+    {
+      "id": "spain-snap-election",
+      "category": "World",
+      "headline": "Spain votes in snap election as polls favour the right",
+      "headlineZh": "西班牙举行提前大选，民调显示右翼占优",
+      "summaryZh": "桑切斯执政八年后面临提前大选，民调显示人民党与极右翼呼声党联合领先。",
+      "c1": "Spaniards are voting on Sunday in a snap general election that could bring an end to Pedro Sánchez's eight years as prime minister. The Socialist leader called the vote after his package of relief measures was defeated in parliament by the conservative People's Party (PP), the far-right Vox and the Catalan separatist party Junts, against a backdrop of street protests over soaring housing costs.\n\nOn paper, the odds are stacked against him. Nearly every survey released before a legal ban on publishing polls in the final five days of the campaign pointed to a clear lead for a possible coalition of the PP and Vox. One polling average, compiled by the newspaper El País on 24 November, put the PP on 31.5 per cent, the Socialists on 29 per cent and Vox on 17.9 per cent. To govern with an outright majority, a party or bloc needs 176 of the 350 seats in Congress.\n\nSánchez, however, insists that his own internal data tells a different story, and he is banking on a late surge of left-wing voters to keep him in office with the help of smaller allies. \"I can't conceive of us losing,\" he told supporters. His rival, Alberto Núñez Feijóo, whose party won the most seats in 2023 but was unable to form a government, has promised that this time the PP will pull it off.\n\nThe campaign has ranged over housing, immigration, pensions and foreign policy, including Sánchez's outspoken criticism of Israel's conduct in Gaza. Campaigning formally ended before Saturday's \"day of reflection\", when rallies and political advertising are banned. Should neither bloc reach 176 seats, Spain could face another round of protracted coalition talks, much as it did after the 2023 vote.",
+      "b2": "Spain is holding a snap general election on Sunday. The result could end Pedro Sánchez's eight years as prime minister. He called the vote after parliament rejected his relief measures. The conservative People's Party (PP), the far-right party Vox and the Catalan party Junts all voted against them, while many people were protesting about high housing costs.\n\nThe polls do not look good for Sánchez. Almost every survey before the final five days, when publishing polls is banned, showed a clear lead for a possible PP–Vox coalition. An average by the newspaper El País on 24 November put the PP on 31.5 per cent, the Socialists on 29 per cent and Vox on 17.9 per cent. A majority needs 176 of the 350 seats.\n\nHowever, Sánchez says his party's own data is more positive. He hopes many left-wing voters will turn out late and help him stay in power with smaller partners. His rival, Alberto Núñez Feijóo, won the most seats in 2023 but could not form a government. He says the PP will succeed this time.\n\nThe main issues have been housing, immigration, pensions and foreign policy, including Gaza. On Saturday, a \"day of reflection\", rallies and political ads were not allowed.",
+      "vocab": [
+        {
+          "word": "snap election",
+          "pos": "n.",
+          "ipa": "",
+          "zh": "提前选举",
+          "en": "an election called earlier than expected",
+          "example": "The prime minister surprised everyone by calling a snap election in the middle of winter.",
+          "forms": [
+            "snap general election"
+          ]
+        },
+        {
+          "word": "against a backdrop of",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "在……的背景下",
+          "en": "in a situation or setting of",
+          "example": "The festival went ahead against a backdrop of rising ticket prices."
+        },
+        {
+          "word": "the odds are stacked against",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "形势十分不利",
+          "en": "success is very unlikely for someone",
+          "example": "The odds are stacked against small bookshops, yet ours is still thriving."
+        },
+        {
+          "word": "outright",
+          "pos": "adj.",
+          "ipa": "/ˈaʊtraɪt/",
+          "zh": "完全的；彻底的",
+          "en": "complete and clear, with no doubt",
+          "example": "No team has an outright advantage at this stage of the season."
+        },
+        {
+          "word": "bank on",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "指望；依赖",
+          "en": "to rely on something happening",
+          "example": "Don't bank on the trains running on time during the holidays.",
+          "forms": [
+            "banking on"
+          ]
+        },
+        {
+          "word": "form a government",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "组建政府",
+          "en": "to gather enough support to govern",
+          "example": "After weeks of talks, the two parties finally agreed to form a government together."
+        },
+        {
+          "word": "pull it off",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "成功做成（难事）",
+          "en": "to succeed in doing something difficult",
+          "example": "Nobody thought she could finish the marathon, but she pulled it off."
+        },
+        {
+          "word": "outspoken",
+          "pos": "adj.",
+          "ipa": "/aʊtˈspəʊkən/",
+          "zh": "直言不讳的",
+          "en": "saying opinions openly, even if they offend",
+          "example": "My grandmother is outspoken about anything she thinks is unfair."
+        },
+        {
+          "word": "protracted",
+          "pos": "adj.",
+          "ipa": "/prəˈtræktɪd/",
+          "zh": "旷日持久的",
+          "en": "lasting longer than expected or wanted",
+          "example": "The protracted dispute delayed the building project by two years."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "Sánchez called the election after parliament rejected his relief measures.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "文中说 \"called the vote after his package of relief measures was defeated in parliament\"，与题干一致。"
+        },
+        {
+          "type": "tfng",
+          "q": "In the El País polling average, the Socialists were ahead of the People's Party.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "平均民调为 \"the PP on 31.5 per cent, the Socialists on 29 per cent\"，社会党落后，与题干相反。"
+        },
+        {
+          "type": "tfng",
+          "q": "Most voters under 30 say they will support Sánchez's party.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文中只提到 \"a late surge of left-wing voters\"，没有提及30岁以下选民的投票意向。"
+        },
+        {
+          "type": "mcq",
+          "q": "What happens on Spain's 'day of reflection'?",
+          "options": [
+            "Final polls are published",
+            "Candidates hold their last debate",
+            "Rallies and political advertising are banned",
+            "Votes are counted in Congress"
+          ],
+          "answer": 2,
+          "explain": "文中说 \"day of reflection\" 当天 \"rallies and political advertising are banned\"。"
+        }
+      ],
+      "discuss": "Why do you think some countries ban opinion polls in the days before an election? Is this a good way to protect voters, or does it limit free information?",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+        }
+      ]
+    },
+    {
+      "id": "gnowangerup-quake-swarm",
+      "category": "Science",
+      "headline": "WA farming town shaken by 2,500 earthquakes, and nobody knows why",
+      "headlineZh": "西澳农业小镇今年经历约2500次地震，原因成谜",
+      "summaryZh": "西澳Gnowangerup今年记录约2500次地震，最大3.8级，科学家仍无法解释成因。",
+      "c1": "For residents of Gnowangerup, a small farming town in Western Australia's Great Southern region, the ground has rarely kept still this year. Scientists have detected roughly 2,500 earthquakes beneath the area since activity began at the start of the year, an astonishing tally for a quiet community about 300 kilometres south-east of Perth, at the foot of the popular Stirling Range.\n\nThe vast majority of the tremors have been so faint that only instruments could pick them up, and the strongest registered a magnitude of 3.8. Even so, they have taken a toll on sleep. Farmer Timm House, whose property sits just outside town and on which nearly all of the quakes have been recorded, says his family has frequently been jolted awake at night, likening the stronger ones to a truck or train passing the front door. The novelty, he admits, has long since worn off; what unsettles him is not knowing what lies behind them or how severe they might become.\n\nThat uncertainty is shared by the experts. The Geological Survey of Western Australia installed local monitoring sites once the swarm got under way, and geophysicist John O'Donnell says researchers were taken aback by the sheer numbers. Although southern WA is known for its earthquakes and such localised swarms are fairly common there, scientists still cannot explain why they occur.\n\nNor can they forecast when the next quake will strike. According to Dr O'Donnell, the best guide to where earthquakes will happen is where they have happened before, which allows experts to flag areas as more prone to activity without being able to pin down the timing. Reassuringly, the shire president, Kate O'Keeffe, says no damage has been reported, and the swarm has drawn international scientific interest.",
+      "b2": "Gnowangerup is a small farming town in Western Australia's Great Southern region, about 300 kilometres south-east of Perth. Since the start of this year, scientists have recorded about 2,500 earthquakes under the area.\n\nMost of the earthquakes were too small for people to feel, and only instruments could detect them. The biggest one was magnitude 3.8. Farmer Timm House lives just outside the town, and nearly all of the quakes have been recorded on his land. He says his family is often woken up at night, and the stronger quakes feel like a truck or train going past the house. He is no longer excited by them. Instead, he worries because nobody knows what is causing them or how strong they could become.\n\nThe Geological Survey of Western Australia set up local monitoring sites when the activity started. Geophysicist John O'Donnell says researchers were surprised by how many quakes there were. Southern WA often has groups of earthquakes like this, but scientists still do not know why.\n\nThey also cannot predict when the next one will happen. Dr O'Donnell says past earthquakes are the best guide to where future ones may occur. The local shire president, Kate O'Keeffe, says there has been no damage.",
+      "vocab": [
+        {
+          "word": "tally",
+          "pos": "n.",
+          "ipa": "/ˈtæli/",
+          "zh": "总数；累计数",
+          "en": "a total number counted so far",
+          "example": "Her tally of goals this season is already a club record."
+        },
+        {
+          "word": "take a toll on",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "对……造成损害",
+          "en": "to have a bad effect on something over time",
+          "example": "Working night shifts for years can take a toll on your health.",
+          "forms": [
+            "taken a toll on"
+          ]
+        },
+        {
+          "word": "jolt awake",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "猛然惊醒",
+          "en": "to wake suddenly and sharply",
+          "example": "A loud crash outside jolted me awake at 3 a.m.",
+          "forms": [
+            "jolted awake"
+          ]
+        },
+        {
+          "word": "wear off",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "逐渐消失",
+          "en": "to gradually disappear or stop having an effect",
+          "example": "The excitement of the new job wore off after a few months.",
+          "forms": [
+            "worn off"
+          ]
+        },
+        {
+          "word": "unsettle",
+          "pos": "v.",
+          "ipa": "/ʌnˈsetl/",
+          "zh": "使不安",
+          "en": "to make someone feel worried or uncomfortable",
+          "example": "The sudden change of plans unsettled the whole team.",
+          "forms": [
+            "unsettles"
+          ]
+        },
+        {
+          "word": "get under way",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "开始；启动",
+          "en": "to start happening",
+          "example": "The meeting finally got under way after a twenty-minute delay.",
+          "forms": [
+            "got under way"
+          ]
+        },
+        {
+          "word": "be taken aback",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "吃惊；愕然",
+          "en": "to be very surprised",
+          "example": "I was taken aback by how much the rent had gone up.",
+          "forms": [
+            "taken aback"
+          ]
+        },
+        {
+          "word": "sheer",
+          "pos": "adj.",
+          "ipa": "/ʃɪə(r)/",
+          "zh": "纯粹的；（数量）庞大的",
+          "en": "used to stress how great an amount is",
+          "example": "The sheer size of the crowd made it hard to find my friends."
+        },
+        {
+          "word": "pin down",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "确定；查明",
+          "en": "to find out or state something exactly",
+          "example": "Doctors are still trying to pin down the cause of her headaches."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "Most of the earthquakes in Gnowangerup were strong enough for residents to feel.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "文中说 \"so faint that only instruments could pick them up\"，大多数地震人感觉不到，与题干相反。"
+        },
+        {
+          "type": "tfng",
+          "q": "Researchers were surprised by how many earthquakes were recorded.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "文中说研究人员 \"were taken aback by the sheer numbers\"，即对数量感到吃惊。"
+        },
+        {
+          "type": "tfng",
+          "q": "Hiking in the Stirling Range has been restricted because of the earthquakes.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文中只提到小镇位于 \"the popular Stirling Range\" 脚下，没有提到徒步是否受限。"
+        },
+        {
+          "type": "mcq",
+          "q": "According to Dr O'Donnell, what is the best guide to where earthquakes will occur?",
+          "options": [
+            "The depth of underground water",
+            "Places where earthquakes have happened before",
+            "Reports from local farmers",
+            "The size of the largest recent quake"
+          ],
+          "answer": 1,
+          "explain": "文中说 \"the best guide to where earthquakes will happen is where they have happened before\"。"
+        }
+      ],
+      "discuss": "Why do you think people often find uncertainty more stressful than a known risk? How should scientists talk to the public about things they cannot yet explain?",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/wa-town-hit-by-2500-earthquakes/107429732"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-southeast-asia-pause",
+      "category": "Tech",
+      "headline": "Nvidia reportedly pauses AI server shipments to four Southeast Asian nations",
+      "headlineZh": "据报英伟达暂停向东南亚四国出货AI服务器",
+      "summaryZh": "美国新出口规定生效后，英伟达据报要求戴尔等暂停向新马泰印尼发货。",
+      "c1": "Nvidia has reportedly told server makers including Dell and Supermicro to halt shipments of AI servers to Malaysia, Singapore, Thailand and Indonesia, according to the Financial Times and The Wall Street Journal, both citing unnamed sources. Neither Nvidia nor its partners have publicly confirmed the instruction, and it remains unclear how long the pause will last.\n\nThe move appears to stem from a US Commerce Department rule that came into force on 19 November. It requires a licence to ship advanced AI chips and servers to or within Indonesia, Malaysia, Singapore, Thailand and Brazil, and is intended to close a loophole that allowed Chinese companies to rent computing power from cloud providers abroad rather than buying restricted chips outright. Data centres that already serve Chinese-owned firms have been given 90 days to obtain licences.\n\nThe ripple effects are already being felt. Singapore-based Aolani, which had planned to lease advanced computing capacity to ByteDance, the Chinese owner of TikTok, has reportedly seen lenders freeze around US$500 million in credit tied to the project. Singapore's Deputy Prime Minister, Gan Kim Yong, said on 27 November that the government had not confirmed any official stop and that officials were consulting local businesses to gauge the impact.\n\nThe episode illustrates how Southeast Asia, home to a growing number of data centres, has been caught in the crossfire of the technology rivalry between Washington and Beijing. For countries that have tried to stay on good terms with both powers, tighter controls arguably make that delicate balancing act considerably harder to sustain, particularly if the pause turns out to be more than temporary.",
+      "b2": "According to the Financial Times and The Wall Street Journal, Nvidia has told server makers such as Dell and Supermicro to stop sending AI servers to Malaysia, Singapore, Thailand and Indonesia. The reports are based on unnamed sources. Nvidia and its partners have not confirmed this, and nobody knows how long the pause will last.\n\nThe reason seems to be a new US rule that started on 19 November. Companies now need a licence to send advanced AI chips and servers to Indonesia, Malaysia, Singapore, Thailand and Brazil. The aim is to stop Chinese companies from renting computing power from cloud providers in other countries. Data centres that already work for Chinese-owned firms have 90 days to get a licence.\n\nThe pause is already having an effect. A Singapore company, Aolani, planned to rent computing power to ByteDance, the Chinese owner of TikTok. Lenders have reportedly frozen about US$500 million in credit for the project. Singapore's Deputy Prime Minister, Gan Kim Yong, said the government had not confirmed any official stop and was talking to local businesses.\n\nThe situation shows how Southeast Asia is stuck in the middle of the technology competition between the US and China.",
+      "vocab": [
+        {
+          "word": "halt",
+          "pos": "v.",
+          "ipa": "/hɔːlt/",
+          "zh": "使停止；叫停",
+          "en": "to stop something, often suddenly",
+          "example": "The council halted work on the bridge after cracks were found."
+        },
+        {
+          "word": "stem from",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "源于；起因于",
+          "en": "to be caused by something",
+          "example": "Many of our arguments stem from simple misunderstandings."
+        },
+        {
+          "word": "come into force",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "（法规）生效",
+          "en": "to start to apply officially",
+          "example": "The new parking rules came into force on the first of the month.",
+          "forms": [
+            "came into force"
+          ]
+        },
+        {
+          "word": "close a loophole",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "堵住漏洞",
+          "en": "to change a rule so people can't avoid it",
+          "example": "The government promised to close a loophole that let landlords avoid the tax."
+        },
+        {
+          "word": "ripple effect",
+          "pos": "n.",
+          "ipa": "",
+          "zh": "连锁反应",
+          "en": "a spreading series of results from one event",
+          "example": "The factory closure had a ripple effect on local cafés and shops."
+        },
+        {
+          "word": "gauge",
+          "pos": "v.",
+          "ipa": "/ɡeɪdʒ/",
+          "zh": "评估；判断",
+          "en": "to judge or measure something",
+          "example": "It's hard to gauge how people really feel from a short survey."
+        },
+        {
+          "word": "caught in the crossfire",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "被卷入纷争；殃及池鱼",
+          "en": "harmed by a conflict between others",
+          "example": "When my parents argued, I often felt caught in the crossfire."
+        },
+        {
+          "word": "stay on good terms with",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "与……保持良好关系",
+          "en": "to keep a friendly relationship",
+          "example": "She tries to stay on good terms with all her former flatmates."
+        },
+        {
+          "word": "balancing act",
+          "pos": "n.",
+          "ipa": "",
+          "zh": "平衡之术",
+          "en": "an effort to keep competing demands satisfied",
+          "example": "Working full-time while studying is a real balancing act."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "Nvidia has publicly confirmed that it asked its partners to stop the shipments.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "文中说 \"Neither Nvidia nor its partners have publicly confirmed the instruction\"，与题干相反。"
+        },
+        {
+          "type": "tfng",
+          "q": "The new US licence rule also applies to Brazil.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "文中列出规定适用于 \"Indonesia, Malaysia, Singapore, Thailand and Brazil\"，包括巴西。"
+        },
+        {
+          "type": "tfng",
+          "q": "Dell has cancelled its contracts with customers in Malaysia.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文中只说英伟达据报要求戴尔 \"halt shipments\"，没有提到戴尔取消合同。"
+        },
+        {
+          "type": "mcq",
+          "q": "What is the US rule mainly intended to prevent?",
+          "options": [
+            "Southeast Asian countries building new data centres",
+            "Banks lending money to cloud companies",
+            "Dell and Supermicro selling servers in the US",
+            "Chinese companies renting computing power from cloud providers abroad"
+          ],
+          "answer": 3,
+          "explain": "文中说规定旨在 \"close a loophole that allowed Chinese companies to rent computing power from cloud providers abroad\"。"
+        }
+      ],
+      "discuss": "Why do you think smaller countries find it difficult to stay neutral when big powers compete over technology? Will this become easier or harder in the future?",
+      "sources": [
+        {
+          "name": "Finimize",
+          "url": "https://finimize.com/content/nvidia-pauses-server-shipments-across-four-southeast-asian-markets"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/"
+        },
+        {
+          "name": "Tech Times",
+          "url": "https://www.techtimes.com/articles/331670/20261127/nvidia-reportedly-tells-dell-super-micro-stop-server-shipments-southeast-asia.htm"
+        }
+      ]
+    },
+    {
+      "id": "acmi-lifelike-puppets",
+      "category": "Culture",
+      "headline": "From E.T. to Agro: Melbourne exhibition celebrates on-screen puppets",
+      "headlineZh": "从E.T.到Agro：墨尔本展览致敬银幕木偶",
+      "summaryZh": "ACMI新展《Lifelike》汇集经典电影木偶，评论人赞其工艺，也指出过于怀旧。",
+      "c1": "In an age when the creatures on our screens are increasingly conjured up by computers, a new exhibition at Melbourne's Australian Centre for the Moving Image (ACMI) sets out to celebrate the handmade alternative. Lifelike, which opened on 20 November and runs until 18 April 2027, brings together screen puppets ranging from Pinocchio, Yoda and E.T. to Chucky and the facehuggers of the Alien films, alongside concept art, early design sketches and behind-the-scenes footage.\n\nLocal visitors will find plenty to tug at the heartstrings. Australian television is represented by Agro, the famously unruly puppet of the 1990s, and by Modigliana the Cat from The Ferals. A room devoted to Jim Henson features Muppets from Labyrinth and The Dark Crystal, and lets visitors try their hand at puppeteering in front of a camera, while a haunted-house-style Nightmare Room gathers horror characters together.\n\nWriting for ABC Arts, critic Tansy Gardam admires the craftsmanship on display but identifies a tension at the show's heart. The heavy emphasis on Henson, the largely chronological layout and the retro styling can, she suggests, make the exhibition \"feel like a funeral for an art form\". Sections on Weta Workshop creatures and on motion capture, presented as a kind of digital puppetry, push back against that impression, yet in her view the show remains geared towards nostalgia rather than winning over new fans.\n\nThere is also a gentle irony in displaying puppets in motionless glass cases, separated from the performers who once brought them to life. Up close, many of them show their age, with worn felt and crumbling foam latex. Paradoxically, though, those very flaws are part of the appeal, reminding viewers how much skill it took to make such fragile objects seem alive.",
+      "b2": "Today many film creatures are made by computers. A new exhibition at Melbourne's Australian Centre for the Moving Image (ACMI) celebrates puppets made by hand instead. It is called Lifelike, and it runs from 20 November until 18 April 2027. It includes famous puppets such as Pinocchio, Yoda, E.T. and Chucky, as well as concept art, early sketches and behind-the-scenes videos.\n\nThere are also some Australian favourites, including Agro, the cheeky TV puppet from the 1990s, and Modigliana the Cat from The Ferals. One room is about Jim Henson and his Muppets. There, visitors can try using a puppet in front of a camera. Another room is full of horror characters.\n\nABC Arts critic Tansy Gardam likes the skill on show, but she has one main concern. Because the exhibition focuses so much on Henson, mostly follows the order of history and uses a retro style, it can feel like a goodbye to an old art form. Sections on Weta Workshop and motion capture are more modern, but she thinks the show is still mostly about nostalgia.\n\nThe puppets are kept in still glass cases, without the people who made them move. Many look old and worn, but this also makes them interesting to see.",
+      "vocab": [
+        {
+          "word": "conjure up",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "变出；创造出",
+          "en": "to make something appear as if by magic",
+          "example": "The chef conjured up a delicious dinner from a few leftovers.",
+          "forms": [
+            "conjured up"
+          ]
+        },
+        {
+          "word": "set out to",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "着手；旨在",
+          "en": "to start with a clear aim",
+          "example": "The documentary sets out to explain why housing is so expensive.",
+          "forms": [
+            "sets out to"
+          ]
+        },
+        {
+          "word": "tug at the heartstrings",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "触动心弦",
+          "en": "to make people feel strong emotion, often sadness",
+          "example": "The film's final scene really tugged at my heartstrings."
+        },
+        {
+          "word": "unruly",
+          "pos": "adj.",
+          "ipa": "/ʌnˈruːli/",
+          "zh": "难以管束的；不守规矩的",
+          "en": "behaving badly and hard to control",
+          "example": "The teacher managed to calm the unruly class in minutes."
+        },
+        {
+          "word": "try one's hand at",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "尝试（做某事）",
+          "en": "to attempt an activity for the first time",
+          "example": "After retiring, Dad decided to try his hand at pottery.",
+          "forms": [
+            "try their hand at"
+          ]
+        },
+        {
+          "word": "geared towards",
+          "pos": "adj. phr.",
+          "ipa": "",
+          "zh": "面向；以……为目的",
+          "en": "designed for a particular purpose or group",
+          "example": "The workshop is geared towards people starting their first business."
+        },
+        {
+          "word": "win over",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "赢得……的支持",
+          "en": "to persuade someone to support or like you",
+          "example": "The new coach quickly won over the sceptical fans.",
+          "forms": [
+            "winning over"
+          ]
+        },
+        {
+          "word": "show one's age",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "显出老旧",
+          "en": "to look old or worn",
+          "example": "Our car is starting to show its age, but it still runs well.",
+          "forms": [
+            "show their age"
+          ]
+        },
+        {
+          "word": "paradoxically",
+          "pos": "adv.",
+          "ipa": "/ˌpærəˈdɒksɪkli/",
+          "zh": "矛盾的是；反常的是",
+          "en": "in a way that seems to contradict itself",
+          "example": "Paradoxically, the busier I am, the more I get done."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "The Lifelike exhibition is due to close in April 2027.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "文中说展览 \"runs until 18 April 2027\"，与题干一致。"
+        },
+        {
+          "type": "tfng",
+          "q": "The critic thinks the exhibition pays too little attention to Jim Henson.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "评论人认为 \"The heavy emphasis on Henson\" 让展览显得怀旧，即重点过多而非过少。"
+        },
+        {
+          "type": "tfng",
+          "q": "Entry to the exhibition is free for children.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文中没有提到门票价格或儿童是否免费。"
+        },
+        {
+          "type": "mcq",
+          "q": "What does the writer describe as ironic about the exhibition?",
+          "options": [
+            "Lifelike puppets are shown in motionless glass cases",
+            "Digital creatures are displayed beside handmade ones",
+            "Australian puppets are placed in a horror room",
+            "Visitors are not allowed to take photos"
+          ],
+          "answer": 0,
+          "explain": "文中说 \"a gentle irony in displaying puppets in motionless glass cases\"。"
+        }
+      ],
+      "discuss": "Why do you think many people feel more emotionally attached to handmade puppets than to computer-generated characters? Will this feeling survive as technology improves?",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-29/lifelike-celebrates-ingenuity-nostalgia-on-screen-puppets/107430570"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Stranded at Richmond Station",
+    "titleZh": "困在里士满车站",
+    "setting": "Two colleagues meet on a crowded platform at Richmond station after their morning train is cancelled.",
+    "settingZh": "早高峰列车取消后，两位同事在拥挤的里士满车站站台上碰面。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Don't tell me it's been cancelled again. That's the third time this week!",
+        "zh": "别告诉我又取消了。这周都第三次了！"
+      },
+      {
+        "s": "B",
+        "name": "Declan",
+        "en": "Yep, a signal fault near Caulfield, apparently. They reckon it's a forty-minute wait.",
+        "zh": "是啊，听说是考菲尔德附近信号故障。他们说要等四十分钟。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Brilliant. I've got a client meeting at nine, so I'm cutting it pretty fine.",
+        "zh": "真棒。我九点要见客户，时间已经很紧了。"
+      },
+      {
+        "s": "B",
+        "name": "Declan",
+        "en": "Could you dial in from your phone? It beats rocking up half an hour late.",
+        "zh": "你能用手机先接入会议吗？总比迟到半小时才露面强。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Maybe. I'll give my manager a heads-up first, so she isn't blindsided.",
+        "zh": "也许吧。我先给经理打个招呼，免得她措手不及。"
+      },
+      {
+        "s": "B",
+        "name": "Declan",
+        "en": "Good call. Honestly, I'm starting to think I should bite the bullet and cycle.",
+        "zh": "好主意。说真的，我开始觉得该咬咬牙骑车上班了。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "In this weather? You'd be drenched before you even hit Punt Road.",
+        "zh": "这种天气？你还没到庞特路就浑身湿透了。"
+      },
+      {
+        "s": "B",
+        "name": "Declan",
+        "en": "Fair point. Mind you, a bit of rain beats being stuck on a packed platform.",
+        "zh": "有道理。不过话说回来，淋点雨总比困在挤满人的站台上强。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "True. Did you see that story about the WA town with thousands of earthquakes?",
+        "zh": "也是。你看到那个西澳小镇发生几千次地震的新闻了吗？"
+      },
+      {
+        "s": "B",
+        "name": "Declan",
+        "en": "I did! Imagine being woken up every other night by your house rattling.",
+        "zh": "看了！想象一下隔三岔五被房子晃醒的感觉。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Makes a delayed train seem like small potatoes, doesn't it?",
+        "zh": "这么一比，火车晚点简直不算什么，对吧？"
+      },
+      {
+        "s": "B",
+        "name": "Declan",
+        "en": "It definitely puts things in perspective. Oh, look, they've just announced replacement buses.",
+        "zh": "确实让人看开了。哦，你看，刚广播说有替代巴士了。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Typical. Shall we make a run for it before the queue gets out of hand?",
+        "zh": "果然如此。趁排队还没乱成一团，我们赶紧冲过去吧？"
+      },
+      {
+        "s": "B",
+        "name": "Declan",
+        "en": "Lead the way. If we're quick, we might even grab a coffee at the other end.",
+        "zh": "你带路。动作快的话，到了那边说不定还能买杯咖啡。"
+      }
+    ],
+    "phrases": [
+      {
+        "plain": "I might be late",
+        "en": "I'm cutting it pretty fine",
+        "zh": "时间很紧，差点来不及"
+      },
+      {
+        "plain": "arriving",
+        "en": "rocking up",
+        "zh": "（口语）到场、露面"
+      },
+      {
+        "plain": "tell my manager in advance",
+        "en": "give my manager a heads-up",
+        "zh": "提前打招呼、预先告知"
+      },
+      {
+        "plain": "surprised in a bad way",
+        "en": "blindsided",
+        "zh": "被打个措手不及"
+      },
+      {
+        "plain": "do the difficult thing",
+        "en": "bite the bullet",
+        "zh": "咬牙做不情愿的事"
+      },
+      {
+        "plain": "not important",
+        "en": "small potatoes",
+        "zh": "微不足道的小事"
+      },
+      {
+        "plain": "hurry over there",
+        "en": "make a run for it",
+        "zh": "赶紧冲过去"
+      },
+      {
+        "plain": "becomes too long or chaotic",
+        "en": "gets out of hand",
+        "zh": "失控、乱成一团"
+      }
+    ]
+  }
+}
