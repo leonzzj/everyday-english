@@ -1,0 +1,753 @@
+{
+  "date": "2026-11-30",
+  "issueNo": 43,
+  "title": "Netanyahu's offer, eating less and a record sales weekend",
+  "createdAt": "2026-11-30T06:50:00+11:00",
+  "stories": [
+    {
+      "id": "israel-rotation-offer",
+      "category": "World",
+      "headline": "Netanyahu offers to share Israel's top job with rival Eisenkot",
+      "headlineZh": "内塔尼亚胡提议与对手艾森科特轮流出任总理",
+      "summaryZh": "以色列大选结果胶着，内塔尼亚胡提出让艾森科特先任总理，但团结政府前景仍不明朗。",
+      "c1": "Benjamin Netanyahu, Israel's longest-serving prime minister, has made a striking offer to the man trying to replace him. In what amounts to a dramatic climbdown, he has said he would be willing to let his rival Gadi Eisenkot, a former chief of the military, serve first as prime minister in a rotating arrangement, with Netanyahu taking the second turn.\n\nThe proposal follows an inconclusive election on 27 October that left neither man with a clear path to power. Israel's president subsequently asked Eisenkot, whose Yashar party drew a significant share of votes away from Netanyahu's Likud, to try to form a government. He has until 6 December to do so, although that deadline could be extended by 14 days.\n\nNetanyahu framed the offer as a selfless gesture, arguing that the \"existential threat\" facing the country obliged him to put his own claim aside. Eisenkot, however, has accused Likud of stalling, saying weeks of attempted negotiations were met with \"refusal and evasion\". He has also been busy shoring up support elsewhere, signing coalition deals this week with the left-wing Democrats and the right-wing Yisrael Beiteinu. Anyone willing to join him must accept four principles, among them dismantling Hamas's rule in Gaza and introducing compulsory national service for all citizens, including the Arab minority.\n\nThe two men met again on Sunday, but early reports suggested that a unity government still looked doubtful. Critics see Netanyahu's offer as a last-ditch attempt to stay relevant; his supporters insist it reflects genuine concern for stability. Either way, the coming week is likely to prove decisive for Israel's political future.",
+      "b2": "Israel's prime minister, Benjamin Netanyahu, has made a surprising offer to his rival. He says he would let Gadi Eisenkot, a former military chief, become prime minister first under a rotating deal. Netanyahu would then take the second turn.\n\nThe offer comes after an election on 27 October that did not give either man a clear win. Israel's president then asked Eisenkot, whose Yashar party took many votes from Netanyahu's Likud, to try to form a government. He has until 6 December, and he may get 14 more days.\n\nNetanyahu said the serious threats facing Israel meant he had to put his own ambitions aside. But Eisenkot says Likud has been wasting time and refusing to negotiate properly. This week he signed coalition deals with two other parties, the left-wing Democrats and the right-wing Yisrael Beiteinu. He says any partner must accept four principles, including ending Hamas's rule in Gaza and national service for all citizens.\n\nThe two leaders met again on Sunday, but early reports said a unity government still seemed unlikely. Some people think Netanyahu is simply trying to hold on to power. Others believe he really wants stability. The next week could decide who leads Israel.",
+      "vocab": [
+        {
+          "word": "climbdown",
+          "pos": "n.",
+          "ipa": "/ˈklaɪmdaʊn/",
+          "zh": "让步；退让",
+          "en": "an act of giving up a position you held firmly before",
+          "example": "The minister's sudden climbdown on the fuel tax surprised even her own colleagues."
+        },
+        {
+          "word": "inconclusive",
+          "pos": "adj.",
+          "ipa": "/ˌɪnkənˈkluːsɪv/",
+          "zh": "无定论的；不确定的",
+          "en": "not leading to a clear result or decision",
+          "example": "The first round of talks was inconclusive, so they agreed to meet again."
+        },
+        {
+          "word": "a clear path to power",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "明确的执政之路",
+          "en": "an obvious way of gaining control of government",
+          "example": "With so many small parties in parliament, no leader has a clear path to power."
+        },
+        {
+          "word": "draw votes away from",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "分走（某方的）选票",
+          "en": "to attract voters who would normally support another party",
+          "example": "The new independent candidate could draw votes away from both major parties.",
+          "forms": [
+            "drew a significant share of votes away from"
+          ]
+        },
+        {
+          "word": "frame",
+          "pos": "v.",
+          "ipa": "/freɪm/",
+          "zh": "把……描述为",
+          "en": "to present something in a particular way",
+          "example": "She framed the job cuts as a chance for the company to start afresh.",
+          "forms": [
+            "framed"
+          ]
+        },
+        {
+          "word": "stall",
+          "pos": "v.",
+          "ipa": "/stɔːl/",
+          "zh": "拖延；故意拖时间",
+          "en": "to delay deliberately to avoid making a decision",
+          "example": "The landlord kept stalling whenever we asked about fixing the heater.",
+          "forms": [
+            "stalling"
+          ]
+        },
+        {
+          "word": "shore up support",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "巩固支持",
+          "en": "to strengthen the backing you have from others",
+          "example": "The coach met the senior players to shore up support before the final.",
+          "forms": [
+            "shoring up support"
+          ]
+        },
+        {
+          "word": "last-ditch attempt",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "最后一搏",
+          "en": "a final effort made when everything else has failed",
+          "example": "In a last-ditch attempt to save the café, the owners started a crowdfunding page."
+        },
+        {
+          "word": "prove decisive",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "证明是决定性的",
+          "en": "to turn out to be the factor that decides the result",
+          "example": "Her local knowledge could prove decisive in winning the contract."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "Netanyahu has offered to serve as prime minister before Eisenkot under a rotation deal.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "原文说内塔尼亚胡愿意让艾森科特先任总理：“let his rival Gadi Eisenkot ... serve first”，自己排第二轮，因此为False。"
+        },
+        {
+          "type": "tfng",
+          "q": "Eisenkot's deadline to form a government may be extended.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "原文：“that deadline could be extended by 14 days”，期限可以延长，因此为True。"
+        },
+        {
+          "type": "tfng",
+          "q": "Most Israeli voters support a unity government between Likud and Yashar.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文章只说团结政府“still looked doubtful”，没有提到选民对团结政府的支持程度，因此为Not Given。"
+        },
+        {
+          "type": "mcq",
+          "q": "Which of the following is one of Eisenkot's four principles for coalition partners?",
+          "options": [
+            "Holding a new election within a year",
+            "Introducing compulsory national service for all citizens",
+            "Letting Netanyahu lead the government first",
+            "Signing a peace deal with Hamas"
+          ],
+          "answer": 1,
+          "explain": "原文列出原则包括“introducing compulsory national service for all citizens”，所以选B。"
+        }
+      ],
+      "discuss": "Why do you think leaders sometimes agree to share power with their rivals? Can a government built on such a deal really be stable?",
+      "sources": [
+        {
+          "name": "SBS News (AAP)",
+          "url": "https://www.sbs.com.au/news/article/netanyahu-offers-rotate-israeli-premiership-with-eisenkot/97ck4j0jh"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
+        }
+      ]
+    },
+    {
+      "id": "calorie-restriction-c3",
+      "category": "Health",
+      "headline": "Eating a little less may calm an ageing immune protein",
+      "headlineZh": "适度少吃或能抑制与衰老相关的免疫蛋白",
+      "summaryZh": "耶鲁研究发现，适度减少热量摄入会降低免疫蛋白C3水平，或有助减轻衰老引起的慢性炎症。",
+      "c1": "Scientists have long known that eating less can extend lifespan in animals ranging from fruit flies to rhesus monkeys. Extreme restriction, however, comes at a cost: mice fed 40 per cent fewer calories became more prone to infection and reproduced less. Researchers at Yale School of Medicine now think they may have pinpointed one of the mechanisms behind the benefits, which could, in principle, be targeted without drastic dieting.\n\nThe team, led by immunologist Vishwa Deep Dixit, analysed blood plasma from 42 people in CALERIE, a two-year trial in which participants trimmed their calorie intake by roughly 11 to 14 per cent. Of the more than 7,000 proteins they tracked, one stood out: complement component 3, or C3, which fell significantly. C3 is a key part of the complement system, which helps the body clear invading microbes, but when it is overactive it fuels the chronic, low-grade inflammation widely regarded as a hallmark of ageing.\n\nExperiments in mice shed further light on the process. In older animals, much of the C3 was produced not in the liver, where such proteins usually originate, but by particular immune cells lodged in visceral fat. Crucially, blocking C3 activation in mice reduced age-related inflammation. Intriguingly, although most trial participants lost about eight kilograms, the drop in C3 did not track their weight loss, suggesting the effect is largely independent of it.\n\nThe findings, published in Nature Aging, should be treated with caution. The human sample was small, and nobody has shown that suppressing C3 slows ageing in people. The researchers are now exploring whether existing complement-blocking drugs could help, while stressing that \"the goal is to restore the balance\" rather than switch the system off.",
+      "b2": "Scientists have known for a long time that eating less can help many animals, from fruit flies to monkeys, live longer. But eating far too little is harmful. Mice given 40 per cent fewer calories caught infections more easily and had fewer babies. Now researchers at Yale School of Medicine believe they have found one reason why eating less is good for us.\n\nThe team studied blood from 42 people who took part in a two-year trial called CALERIE. These people ate about 11 to 14 per cent fewer calories than usual. The scientists measured more than 7,000 proteins and found that one, called C3, dropped a lot. C3 helps the body fight germs, but too much of it can cause long-term inflammation, which is linked to ageing.\n\nTests on mice showed that in older animals, much of the C3 came from immune cells in belly fat, not from the liver. When the scientists blocked C3 in mice, inflammation linked to age went down. The participants lost weight, but the fall in C3 did not depend on how much weight they lost.\n\nThe study was small, and it has not shown that lowering C3 slows ageing in humans. The team now wants to test existing drugs that block this system.",
+      "vocab": [
+        {
+          "word": "come at a cost",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "要付出代价",
+          "en": "to involve a disadvantage or loss in return for a benefit",
+          "example": "Living in the inner city is convenient, but it comes at a cost.",
+          "forms": [
+            "comes at a cost"
+          ]
+        },
+        {
+          "word": "prone to",
+          "pos": "adj.",
+          "ipa": "/prəʊn/",
+          "zh": "易于……的；有……倾向的",
+          "en": "likely to suffer from or do something",
+          "example": "I'm prone to headaches when I don't drink enough water."
+        },
+        {
+          "word": "pinpoint",
+          "pos": "v.",
+          "ipa": "/ˈpɪnpɔɪnt/",
+          "zh": "准确找出；查明",
+          "en": "to find or identify something exactly",
+          "example": "The mechanic couldn't pinpoint where the strange noise was coming from.",
+          "forms": [
+            "pinpointed"
+          ]
+        },
+        {
+          "word": "in principle",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "理论上；原则上",
+          "en": "in theory, although it has not yet been done in practice",
+          "example": "In principle, anyone can apply, but very few people actually get in."
+        },
+        {
+          "word": "stand out",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "显得突出",
+          "en": "to be much more noticeable or important than others",
+          "example": "Among all the applications, hers really stood out.",
+          "forms": [
+            "stood out"
+          ]
+        },
+        {
+          "word": "a hallmark of",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "……的典型特征",
+          "en": "a typical feature that identifies something",
+          "example": "Careful planning is a hallmark of every successful event she organises."
+        },
+        {
+          "word": "shed light on",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "阐明；使……更清楚",
+          "en": "to help explain something that was not well understood",
+          "example": "The old letters shed light on why the family left Italy.",
+          "forms": [
+            "shed further light on"
+          ]
+        },
+        {
+          "word": "independent of",
+          "pos": "adj.",
+          "ipa": "/ˌɪndɪˈpendənt/",
+          "zh": "不依赖于；与……无关",
+          "en": "not affected or controlled by something else",
+          "example": "The new rule applies independent of how long you've worked here."
+        },
+        {
+          "word": "treat with caution",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "谨慎对待",
+          "en": "to be careful about believing or relying on something",
+          "example": "Online reviews should be treated with caution, as some are fake.",
+          "forms": [
+            "treated with caution"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "Participants in the CALERIE trial cut their calorie intake by about 40 per cent.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "原文说参与者减少约11%至14%的热量：“roughly 11 to 14 per cent”，40%是小鼠实验的数据，因此为False。"
+        },
+        {
+          "type": "tfng",
+          "q": "In older mice, much of the C3 came from immune cells in visceral fat.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "原文：“produced ... by particular immune cells lodged in visceral fat”，因此为True。"
+        },
+        {
+          "type": "tfng",
+          "q": "Some participants dropped out of the trial before it ended.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文章只提到42名参与者和两年的试验，没有提及是否有人中途退出，因此为Not Given。"
+        },
+        {
+          "type": "mcq",
+          "q": "Why does the article say the findings should be treated with caution?",
+          "options": [
+            "The study was funded by a drug company",
+            "The results in mice contradicted the human data",
+            "The human sample was small and no effect on ageing in people has been shown",
+            "Participants did not lose any weight"
+          ],
+          "answer": 2,
+          "explain": "原文：“The human sample was small, and nobody has shown that suppressing C3 slows ageing in people”，所以选C。"
+        }
+      ],
+      "discuss": "Would you be willing to eat noticeably less every day if it might help you stay healthy for longer? Why do you think many people prefer a pill to a lifestyle change?",
+      "sources": [
+        {
+          "name": "ScienceDaily (Yale School of Medicine)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+        }
+      ]
+    },
+    {
+      "id": "black-friday-record",
+      "category": "Business",
+      "headline": "Australians tipped to spend a record $7.2 billion in sales weekend",
+      "headlineZh": "澳洲人预计将在黑五购物季消费创纪录的72亿澳元",
+      "summaryZh": "黑五至网络星期一预计消费72亿澳元，购物人数略减但人均花费大增，零售商利润承压。",
+      "c1": "Australian shoppers are expected to part with a record $7.2 billion over the four days from Black Friday to Cyber Monday, according to forecasts by the Australian Retail Council and Roy Morgan. That figure, covering 27 to 30 November, would be $374 million, or 5.5 per cent, higher than last year, and it represents an upward revision from an earlier estimate of $6.8 billion.\n\nWhat is striking is not so much the size of the total as the way it is made up. The council expects slightly fewer people to take part, around 5.8 million compared with roughly six million a year ago, yet each of them is planning to spend considerably more: an average of $920, up 14.4 per cent. In other words, a smaller pool of committed bargain hunters is doing much of the heavy lifting. Some reports suggest that participation in the event has now overtaken Boxing Day, once the undisputed highlight of the retail calendar.\n\nFor retailers, however, the boom is something of a double-edged sword. Many major chains are grappling with falling profits and sluggish foot traffic, and steep discounts may keep tills ringing while eating into margins. As one industry voice put it, every dollar off the price \"comes straight out of the bottom line\".\n\nBehind the scenes, logistics firms are bracing for the rush. Australia Post has taken on 3,500 extra workers and is running key facilities almost around the clock. Meanwhile, analysts note that the sales are no longer confined to a single long weekend, with promotions stretching across weeks. Whether this spending spree reflects genuine confidence or simply shoppers holding out for discounts remains an open question.",
+      "b2": "Australians are expected to spend a record $7.2 billion during the four days from Black Friday to Cyber Monday. The forecast comes from the Australian Retail Council and Roy Morgan. It covers 27 to 30 November and is $374 million, or 5.5 per cent, more than last year.\n\nInterestingly, fewer people are expected to shop. The council thinks about 5.8 million Australians will take part, down from around six million last year. However, each shopper plans to spend much more, an average of $920, which is 14.4 per cent higher. Some reports say the event is now more popular than Boxing Day.\n\nThis is not all good news for shops. Many big chains have falling profits, and fewer people are visiting stores before the sales. Big discounts bring in customers, but they also reduce how much money shops make on each sale.\n\nDelivery companies are also getting ready. Australia Post has hired 3,500 extra workers and is running important centres almost 24 hours a day. Experts also say the sales now last for weeks, not just one weekend. It is still unclear whether people are spending because they feel confident or because they wait for discounts.",
+      "vocab": [
+        {
+          "word": "part with",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "（不情愿地）花掉；舍弃",
+          "en": "to give or spend something, often reluctantly",
+          "example": "He hates parting with money, so he always checks three shops before buying anything."
+        },
+        {
+          "word": "upward revision",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "上调（预测、数字）",
+          "en": "a change to an estimate that makes it higher",
+          "example": "The bank announced an upward revision of its growth forecast."
+        },
+        {
+          "word": "do the heavy lifting",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "承担主要工作",
+          "en": "to do the hardest or most important part of a task",
+          "example": "In our group project, Mia did most of the heavy lifting on the research.",
+          "forms": [
+            "doing much of the heavy lifting"
+          ]
+        },
+        {
+          "word": "a double-edged sword",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "双刃剑",
+          "en": "something that has both good and bad effects",
+          "example": "Working from home is a double-edged sword: it's flexible, but it can feel isolating."
+        },
+        {
+          "word": "grapple with",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "努力应对；设法解决",
+          "en": "to try hard to deal with a difficult problem",
+          "example": "Many councils are grappling with a shortage of affordable housing.",
+          "forms": [
+            "grappling with"
+          ]
+        },
+        {
+          "word": "eat into",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "侵蚀；消耗",
+          "en": "to gradually use up or reduce something valuable",
+          "example": "Rising rent is eating into the money I'd saved for travel.",
+          "forms": [
+            "eating into"
+          ]
+        },
+        {
+          "word": "brace for",
+          "pos": "phr. v.",
+          "ipa": "",
+          "zh": "为……做好准备",
+          "en": "to prepare yourself for something difficult or unpleasant",
+          "example": "Commuters are bracing for delays during the train strike.",
+          "forms": [
+            "bracing for"
+          ]
+        },
+        {
+          "word": "around the clock",
+          "pos": "idiom",
+          "ipa": "",
+          "zh": "昼夜不停地",
+          "en": "all day and all night without stopping",
+          "example": "Nurses worked around the clock during the flu outbreak."
+        },
+        {
+          "word": "an open question",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "悬而未决的问题",
+          "en": "a matter that has not yet been decided or answered",
+          "example": "Whether the new stadium will pay for itself is still an open question."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "The $7.2 billion forecast is higher than an earlier estimate.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "原文：“an upward revision from an earlier estimate of $6.8 billion”，因此为True。"
+        },
+        {
+          "type": "tfng",
+          "q": "More Australians are expected to shop in the sales this year than last year.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "原文说参与人数略减：“around 5.8 million compared with roughly six million a year ago”，因此为False。"
+        },
+        {
+          "type": "tfng",
+          "q": "Electronics are expected to be the most popular category in this year's sales.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文章没有提到任何具体商品类别，因此为Not Given。"
+        },
+        {
+          "type": "mcq",
+          "q": "Why does the article describe the sales boom as \"a double-edged sword\" for retailers?",
+          "options": [
+            "Discounts attract customers but reduce profit margins",
+            "Shoppers are buying fewer items overall",
+            "Delivery costs have fallen sharply",
+            "Boxing Day sales have been cancelled"
+          ],
+          "answer": 0,
+          "explain": "原文：“steep discounts may keep tills ringing while eating into margins”，折扣带来客流但压缩利润，所以选A。"
+        }
+      ],
+      "discuss": "Why do you think big sales events like Black Friday have become so popular in countries that do not celebrate Thanksgiving? Do they mostly help shoppers or retailers?",
+      "sources": [
+        {
+          "name": "MHD Supply Chain",
+          "url": "https://mhdsupplychain.com.au/2026/11/12/black-friday-spending-tipped-to-hit-7-2bn/"
+        },
+        {
+          "name": "Bush Letter",
+          "url": "https://www.bushletter.com/australians-plan-record-black-friday-spend-despite-higher-rates/"
+        },
+        {
+          "name": "ASCLA",
+          "url": "https://www.ascla.org/australian-shoppers-set-to-spend-record-7-2-billion-over-black-friday/"
+        }
+      ]
+    },
+    {
+      "id": "mike-love-dies",
+      "category": "Culture",
+      "headline": "Beach Boys co-founder Mike Love dies at 85",
+      "headlineZh": "海滩男孩乐队联合创始人迈克·洛夫去世，享年85岁",
+      "summaryZh": "海滩男孩乐队主唱迈克·洛夫去世，他参与创作多首经典歌曲，与布莱恩·威尔逊的恩怨亦广为人知。",
+      "c1": "Mike Love, a founding member of the Beach Boys whose voice became synonymous with the sun-soaked California sound of the 1960s, has died at the age of 85. His publicist, Katie Altman, confirmed that he died on Saturday surrounded by family; no cause of death was given.\n\nBorn in Los Angeles in 1941, Love formed the band in 1961 with his cousins Brian, Carl and Dennis Wilson and their friend Al Jardine. He was the only member to remain with the group throughout its entire history. While Brian Wilson is widely credited as the band's creative genius, Love played a pivotal role in its commercial success: he sang lead on \"California Girls\" and co-wrote hits such as \"I Get Around\", \"Good Vibrations\" and \"Kokomo\", which reached number one in 1988, more than two decades after the band's heyday.\n\nHis legacy, though, is not without controversy. In the 1990s he successfully sued Brian Wilson to gain songwriting credits on dozens of early songs, and he later fought a protracted legal battle with Jardine. After Carl Wilson's death in 1998, Love secured exclusive rights to tour under the Beach Boys name, leading his own version of the band for decades. A much-publicised reunion in 2012 ended in acrimony. Love was well aware of how many fans saw him, once writing that to devoted admirers of Brian, he would \"always be the Antichrist\".\n\nHis death comes less than eighteen months after that of Brian Wilson, who died in June 2025. For many listeners, the pair's turbulent partnership is inseparable from the music itself, which arguably owed as much to their tensions as to their talents.",
+      "b2": "Mike Love, one of the founders of the Beach Boys, has died aged 85. His voice was a big part of the band's sunny California sound in the 1960s. His publicist said he died on Saturday with his family around him. She did not say what caused his death.\n\nLove was born in Los Angeles in 1941. In 1961 he started the band with his cousins Brian, Carl and Dennis Wilson and their friend Al Jardine. He was the only member who stayed in the group for its whole history. Brian Wilson is often seen as the band's genius, but Love helped make it successful. He sang lead on \"California Girls\" and helped write songs such as \"Good Vibrations\" and \"Kokomo\", which went to number one in 1988.\n\nHowever, he was also a controversial figure. In the 1990s he took Brian Wilson to court to get credit for writing many early songs, and he won. After Carl Wilson died in 1998, Love got the right to tour using the Beach Boys name. A reunion in 2012 ended badly.\n\nBrian Wilson died in June 2025. Many fans feel that the difficult relationship between the two men is part of the story of their music.",
+      "vocab": [
+        {
+          "word": "synonymous with",
+          "pos": "adj.",
+          "ipa": "/sɪˈnɒnɪməs/",
+          "zh": "与……同义的；代名词",
+          "en": "so closely linked with something that it brings it to mind",
+          "example": "For many people, Melbourne is synonymous with good coffee."
+        },
+        {
+          "word": "play a pivotal role",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "起关键作用",
+          "en": "to be extremely important in making something happen",
+          "example": "Volunteers played a pivotal role in cleaning up after the floods.",
+          "forms": [
+            "played a pivotal role"
+          ]
+        },
+        {
+          "word": "heyday",
+          "pos": "n.",
+          "ipa": "/ˈheɪdeɪ/",
+          "zh": "全盛时期",
+          "en": "the time when someone or something was most successful",
+          "example": "In its heyday, the old theatre sold out every night."
+        },
+        {
+          "word": "not without controversy",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "并非毫无争议",
+          "en": "causing some public disagreement or criticism",
+          "example": "The new bike lanes have been popular, though not without controversy."
+        },
+        {
+          "word": "protracted",
+          "pos": "adj.",
+          "ipa": "/prəˈtræktɪd/",
+          "zh": "旷日持久的",
+          "en": "lasting longer than expected or than usual",
+          "example": "After protracted negotiations, the two sides finally signed the deal."
+        },
+        {
+          "word": "end in acrimony",
+          "pos": "phr.",
+          "ipa": "",
+          "zh": "不欢而散",
+          "en": "to finish with angry, bitter feelings",
+          "example": "Their business partnership ended in acrimony after a dispute over money.",
+          "forms": [
+            "ended in acrimony"
+          ]
+        },
+        {
+          "word": "much-publicised",
+          "pos": "adj.",
+          "ipa": "/ˌmʌtʃ ˈpʌblɪsaɪzd/",
+          "zh": "广为宣传的",
+          "en": "talked about a lot in the media",
+          "example": "The much-publicised launch turned out to be a bit of a letdown."
+        },
+        {
+          "word": "turbulent",
+          "pos": "adj.",
+          "ipa": "/ˈtɜːbjələnt/",
+          "zh": "动荡的；不平静的",
+          "en": "full of conflict, confusion or sudden change",
+          "example": "She stayed calm throughout a turbulent year at work."
+        },
+        {
+          "word": "inseparable from",
+          "pos": "adj.",
+          "ipa": "/ɪnˈseprəbl/",
+          "zh": "与……密不可分的",
+          "en": "impossible to consider separately from something else",
+          "example": "For him, food is inseparable from family and memory."
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "q": "Mike Love's publicist said he died of complications from an illness.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "explain": "原文明确说“no cause of death was given”，未公布死因，与题干矛盾，因此为False。"
+        },
+        {
+          "type": "tfng",
+          "q": "Love was a member of the Beach Boys for the band's entire history.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "explain": "原文：“He was the only member to remain with the group throughout its entire history”，因此为True。"
+        },
+        {
+          "type": "tfng",
+          "q": "Love won a Grammy Award for \"Kokomo\".",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "explain": "文章只说“Kokomo”在1988年登上榜首（“reached number one”），没有提及格莱美奖，因此为Not Given。"
+        },
+        {
+          "type": "mcq",
+          "q": "What happened in the 1990s, according to the article?",
+          "options": [
+            "Love left the band to start a solo career",
+            "Love won a court case to receive songwriting credits",
+            "The band reunited for a world tour",
+            "Carl Wilson gave Love the rights to the band's name"
+          ],
+          "answer": 1,
+          "explain": "原文：“he successfully sued Brian Wilson to gain songwriting credits”，所以选B。"
+        }
+      ],
+      "discuss": "Why do you think creative partnerships, like those in famous bands, so often end in conflict? Does knowing about an artist's personal disputes change how you feel about their work?",
+      "sources": [
+        {
+          "name": "CNBC (AP)",
+          "url": "https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Bargain Hunting Over Brunch",
+    "titleZh": "早午餐时聊抢购",
+    "setting": "Two friends catch up at a café in Fitzroy on the morning of Cyber Monday.",
+    "settingZh": "网络星期一的早上，两位朋友在菲茨罗伊的一家咖啡馆碰面聊天。",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "You look like you've been up since dawn. Don't tell me you were online shopping.",
+        "zh": "你看起来像是天一亮就起来了。别告诉我你在网上购物。"
+      },
+      {
+        "s": "B",
+        "name": "Tom",
+        "en": "Guilty as charged. I set an alarm for the Black Friday drop on those headphones.",
+        "zh": "我认罪。我定了闹钟去抢那款耳机的黑五降价。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Seriously? Were they actually a good deal, or just marked down from a made-up price?",
+        "zh": "真的吗？那真的划算吗，还是只是从虚高的原价打折？"
+      },
+      {
+        "s": "B",
+        "name": "Tom",
+        "en": "Fair point. I did check, and they're about a hundred bucks cheaper than usual.",
+        "zh": "说得对。我确实查过，比平时便宜大概一百块。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Fair enough, then. I'm trying to steer clear of the sales this year, to be honest.",
+        "zh": "那还行。说实话，我今年在尽量远离这些促销。"
+      },
+      {
+        "s": "B",
+        "name": "Tom",
+        "en": "Good on you. I always end up buying stuff I didn't even know I wanted.",
+        "zh": "你真行。我总是最后买一堆我根本没想过要的东西。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "That's exactly how they get you. Limited-time offers, countdown timers, the whole lot.",
+        "zh": "他们就是这样套住你的。限时优惠、倒计时，一套全上。"
+      },
+      {
+        "s": "B",
+        "name": "Tom",
+        "en": "Mind you, I read that people are spending way more per head this year.",
+        "zh": "不过话说回来，我看到报道说今年人均花费高了很多。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Doesn't surprise me. Everyone's been holding out for discounts since about October.",
+        "zh": "我一点也不意外。大家从十月左右就开始憋着等折扣了。"
+      },
+      {
+        "s": "B",
+        "name": "Tom",
+        "en": "True. Anyway, what are you having? My shout, since I saved a hundred dollars.",
+        "zh": "确实。对了，你想喝点什么？我请客，反正我省了一百块。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Ha, I'll take you up on that. A flat white and maybe one of those almond croissants.",
+        "zh": "哈，那我就不客气了。一杯馥芮白，也许再来个杏仁可颂。"
+      },
+      {
+        "s": "B",
+        "name": "Tom",
+        "en": "Done. Just don't let me near my phone, or I'll be buying a new jacket next.",
+        "zh": "没问题。别让我碰手机，不然我下一步就要买新夹克了。"
+      },
+      {
+        "s": "A",
+        "name": "Priya",
+        "en": "Hand it over, then. I'll keep it safe until you've finished your coffee.",
+        "zh": "那就交出来吧。等你喝完咖啡我再还你。"
+      }
+    ],
+    "phrases": [
+      {
+        "plain": "Yes, I did it.",
+        "en": "Guilty as charged.",
+        "zh": "幽默地承认自己做了某事"
+      },
+      {
+        "plain": "It was a fake discount.",
+        "en": "marked down from a made-up price",
+        "zh": "从虚构的原价打折"
+      },
+      {
+        "plain": "I'm trying to avoid the sales.",
+        "en": "I'm trying to steer clear of the sales",
+        "zh": "steer clear of 避开"
+      },
+      {
+        "plain": "Well done.",
+        "en": "Good on you.",
+        "zh": "澳式口语，表示赞许"
+      },
+      {
+        "plain": "That's how they trick you.",
+        "en": "That's exactly how they get you.",
+        "zh": "get you 指套路、让人上当"
+      },
+      {
+        "plain": "But / However,",
+        "en": "Mind you,",
+        "zh": "口语中补充转折信息"
+      },
+      {
+        "plain": "waiting for discounts",
+        "en": "holding out for discounts",
+        "zh": "hold out for 坚持等待更好的条件"
+      },
+      {
+        "plain": "I'll pay.",
+        "en": "My shout",
+        "zh": "澳洲口语，“我请客”"
+      }
+    ]
+  }
+}
