@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T00:36:00.693Z",
+ "updatedAt": "2026-11-30T11:58:00.843Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,15 +17,15 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "The witchy women who conned the world with their charisma and courage",
-   "url": "https://www.abc.net.au/listen/programs/conversations/kaz-cooke-spooky-ladies-witches-mediums-magic/107414778",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qq/Z/bf.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7f10d2400081d84bddd6f02f8d8eb432.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-11-27",
-   "minutes": 49,
+   "title": "A big, pioneering life in the sky and on the stage",
+   "url": "https://www.abc.net.au/listen/programs/conversations/marilyn-marsh-booth-pilot-playwright/107427952",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qt/Z/lp.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F522e36c686049383ac94adc66eef7de7.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-11-30",
+   "minutes": 52,
    "level": "C1",
    "accent": "AU",
-   "desc": "Cartoonist and author Kaz Cooke on the eccentric and rebellious women who became clairvoyants, mediums, mind-readers and magician's assistants, carving out lives on the fringes of polite Victorian society. In ancient times, women were thought to be able to…"
+   "desc": "How a girl from a town called Shelf kept pushing on doors to become a pioneering female commercial pilot and then a playwright, writing about her big life in the sky and on the ground. When Marilyn Marsh-Booth was growing up in England, her mum had grand…"
   },
   {
    "source": "TED Talks Daily",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "The energy of thought",
-   "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
+   "title": "Striving blind and raw",
+   "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/c26f206d-2e06-4e5b-8156-0d964a42cffc/essay-main-gettyimages-2247445825.jpg?width=480&quality=75&format=auto",
-   "date": "2026-11-27",
+   "image": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=480&quality=75&format=auto",
+   "date": "2026-11-30",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon"
+   "desc": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon"
   }
  ]
 }
