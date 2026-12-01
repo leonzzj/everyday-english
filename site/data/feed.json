@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-01T08:37:45.789Z",
+ "updatedAt": "2026-12-01T19:39:18.181Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Is One Nation now unstoppable?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/is-one-nation-now-unstoppable/107443176",
-   "audio": "https://traffic.megaphone.fm/TECO3290258752.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fd722a500-ecd0-11f1-8af8-a7616acf0cf4%2Fimage%2F53d62f4b16ecd1db2dd22461993113b7.png%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-01",
+   "title": "How low will house prices go?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/how-low-will-house-prices-go/107447840",
+   "audio": "https://traffic.megaphone.fm/TECO1995194986.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fff44e40c-ed99-11f1-83e9-3b11fba6b75f%2Fimage%2Fb340d37cc5b51f61bb575a4cffb71479.jpg%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-02",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "The hype around One Nation has reached fever pitch in 2026. But is the party, and its leader Pauline Hanson, living up to the expectations?&nbsp; The Victorian election tells a mixed story. One Nation finished second to the Liberals on the primary vote, but…"
+   "desc": "We're living through the largest and fastest fall in house prices in at least 40 years. So, what's driving the downturn, and will the market bounce back or continue to decline?&nbsp; Today, independent economist Saul Eslake on what's behind the slump…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "How to build a reputation that gets you job referrals | Stephen Oommen",
-   "url": "http://go.ted.com/StephenOommen",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3",
+   "title": "How to squeeze all the juice out of retirement | Riley Moynes (re-release)",
+   "url": "https://audiocollective.ted.com/",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-01",
-   "minutes": 20,
+   "date": "2026-12-02",
+   "minutes": 16,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "In a job market where AI filters out resumes, floods hiring teams’ inboxes and makes it hard to tell who’s even real, a personal referral can go a long way. So how do you get one? Reputation expert Stephen Oommen breaks down what people who consistently get…"
+   "desc": "Despite common belief, retirement takes more than financial planning. And while you may be beyond ready to go on permanent vacation, you also have to psychologically prepare for when the novelty wears off. Riley Moynes explains the four phases of retirement…"
   },
   {
    "source": "SBS Learn English",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "Striving blind and raw",
-   "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+   "title": "What was coding?",
+   "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=480&quality=75&format=auto",
-   "date": "2026-11-30",
+   "image": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-01",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon"
+   "desc": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon"
   }
  ]
 }
