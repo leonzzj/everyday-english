@@ -1,44 +1,44 @@
 {
- "updatedAt": "2026-11-30T11:58:00.843Z",
+ "updatedAt": "2026-12-01T08:37:45.789Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "How free-to-air TV became a luxury in aged care",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/how-free-to-air-tv-became-a-luxury-in-aged-care/107433664",
-   "audio": "https://traffic.megaphone.fm/TECO7902657442.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Facb2fbe0-ec07-11f1-a8c0-c3c575379f7b%2Fimage%2F833a398e822f63bd2dc4a06b7450c9e0.jpg%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-11-30",
+   "title": "Is One Nation now unstoppable?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/is-one-nation-now-unstoppable/107443176",
+   "audio": "https://traffic.megaphone.fm/TECO3290258752.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fd722a500-ecd0-11f1-8af8-a7616acf0cf4%2Fimage%2F53d62f4b16ecd1db2dd22461993113b7.png%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-01",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Is access to free-to-air TV and wi-fi a luxury? Is a hot breakfast really an enhanced dining experience?&nbsp;&nbsp; Not for most of us. But increasingly residents in aged care facilities are being charged extra for what seem like the basics.&nbsp; Today…"
+   "desc": "The hype around One Nation has reached fever pitch in 2026. But is the party, and its leader Pauline Hanson, living up to the expectations?&nbsp; The Victorian election tells a mixed story. One Nation finished second to the Liberals on the primary vote, but…"
   },
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "A big, pioneering life in the sky and on the stage",
-   "url": "https://www.abc.net.au/listen/programs/conversations/marilyn-marsh-booth-pilot-playwright/107427952",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qt/Z/lp.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F522e36c686049383ac94adc66eef7de7.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-11-30",
-   "minutes": 52,
+   "title": "Encore: The Westfield heiress who became a supercar queen",
+   "url": "https://www.abc.net.au/listen/programs/conversations/betty-klimenko-erebus-motorsport-team-owner/107429368",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/rq.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5a70d26ee7d6a98c964524877a4541b4.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-01",
+   "minutes": 49,
    "level": "C1",
    "accent": "AU",
-   "desc": "How a girl from a town called Shelf kept pushing on doors to become a pioneering female commercial pilot and then a playwright, writing about her big life in the sky and on the ground. When Marilyn Marsh-Booth was growing up in England, her mum had grand…"
+   "desc": "Betty Klimenko was conceived in a jail cell, adopted at seven weeks, then her dad co-founded the Westfield Shopping Centre Group. But Betty was never going to be a conventional heiress. Her dad John Saunders and his business partner Frank Lowy opened their…"
   },
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Sunday Pick: Does your job title even matter? with Gokul Rajaram | from WorkLife with Molly Graham",
-   "url": "https://audiocollective.ted.com/",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1795627563818-70c51a30-7b01-4b74-98ec-b3dbf0b8189c.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-11-29",
-   "minutes": 53,
+   "title": "How to build a reputation that gets you job referrals | Stephen Oommen",
+   "url": "http://go.ted.com/StephenOommen",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-01",
+   "minutes": 20,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "When you’re looking for a new job or reevaluating your position, it can feel like your job title is what determines your value at a company. But how much do titles really matter? According to Gokul Rajaram , not much at all. Gokul is known in the tech…"
+   "desc": "In a job market where AI filters out resumes, floods hiring teams’ inboxes and makes it hard to tell who’s even real, a personal referral can go a long way. So how do you get one? Reputation expert Stephen Oommen breaks down what people who consistently get…"
   },
   {
    "source": "SBS Learn English",
