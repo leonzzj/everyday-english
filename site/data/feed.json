@@ -1,31 +1,31 @@
 {
- "updatedAt": "2026-12-01T19:39:18.181Z",
+ "updatedAt": "2026-12-02T15:13:28.252Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "How low will house prices go?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/how-low-will-house-prices-go/107447840",
-   "audio": "https://traffic.megaphone.fm/TECO1995194986.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fff44e40c-ed99-11f1-83e9-3b11fba6b75f%2Fimage%2Fb340d37cc5b51f61bb575a4cffb71479.jpg%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-02",
-   "minutes": 17,
+   "title": "Jensen Huang's Congress grilling",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/jensen-huang-s-congress-grilling/107453184",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/85.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F72b87dfaec0f36f5d2eb71b303ba9f58.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-03",
+   "minutes": 15,
    "level": "C1",
    "accent": "AU",
-   "desc": "We're living through the largest and fastest fall in house prices in at least 40 years. So, what's driving the downturn, and will the market bounce back or continue to decline?&nbsp; Today, independent economist Saul Eslake on what's behind the slump…"
+   "desc": "Even before he'd stepped into the witness stand, Jensen Huang had publicised his opening statement, which was simply a denial. The Nvidia boss denied believing his mistress was a Chinese spy, denied sharing sensitive information with her, and insisted Nvidia…"
   },
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Encore: The Westfield heiress who became a supercar queen",
-   "url": "https://www.abc.net.au/listen/programs/conversations/betty-klimenko-erebus-motorsport-team-owner/107429368",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qu/Z/rq.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5a70d26ee7d6a98c964524877a4541b4.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-01",
-   "minutes": 49,
+   "title": "Cultivating radical empathy — lessons from yesteryear for a better tomorrow",
+   "url": "https://www.abc.net.au/listen/programs/conversations/roman-krznaric-empathy-good-ancestor-future/107434160",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/6l.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F017cb73881fe4404d08974db9d3e7a80.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-02",
+   "minutes": 53,
    "level": "C1",
    "accent": "AU",
-   "desc": "Betty Klimenko was conceived in a jail cell, adopted at seven weeks, then her dad co-founded the Westfield Shopping Centre Group. But Betty was never going to be a conventional heiress. Her dad John Saunders and his business partner Frank Lowy opened their…"
+   "desc": "Philosopher Roman Krznaric looks to 18th century Japan for recycling tips, tolerance in Medieval Spain, and the abolition of slavery in the Caribbean for concrete, do-able ways to improve our world. Roman Krznaric is an Australian-born, Oxford-based…"
   },
   {
    "source": "TED Talks Daily",
