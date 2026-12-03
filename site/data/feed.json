@@ -1,44 +1,44 @@
 {
- "updatedAt": "2026-12-03T00:46:42.640Z",
+ "updatedAt": "2026-12-03T19:47:13.211Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Jensen Huang's Congress grilling",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/jensen-huang-s-congress-grilling/107453184",
-   "audio": "https://traffic.megaphone.fm/TECO1089208485.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F2b25b438-ee63-11f1-afb0-bf8a34b5cf49%2Fimage%2F72b87dfaec0f36f5d2eb71b303ba9f58.png%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-03",
+   "title": "The Democrats' plan to defund the Iran war",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/the-democrats-plan-to-defund-the-iran-war/107458038",
+   "audio": "https://traffic.megaphone.fm/TECO8465082304.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F57e5e3ca-ef2c-11f1-92ad-3f7fb388b5b9%2Fimage%2F29b6bb6f73d32d3b7da4cc08e76f70a7.png%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-04",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Even before he'd stepped into the witness stand, Jensen Huang had publicised his opening statement, which was simply a denial.&nbsp; The Nvidia boss denied believing his mistress was a Chinese spy, denied sharing sensitive information with her, and insisted…"
+   "desc": "Next week the Democrats will have a chance to stop the war in Iran by blocking funding for it. So, will they move to frustrate Donald Trump's war effort or wait until they take control of Congress in the New Year? Today, Stephen Wertheim, a senior fellow at…"
   },
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Cultivating radical empathy — lessons from yesteryear for a better tomorrow",
-   "url": "https://www.abc.net.au/listen/programs/conversations/roman-krznaric-empathy-good-ancestor-future/107434160",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qv/Z/6l.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F017cb73881fe4404d08974db9d3e7a80.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-02",
-   "minutes": 53,
+   "title": "Encore: Waking up as a quadruple amputee",
+   "url": "https://www.abc.net.au/listen/programs/conversations/encore-mandy-mcracken-sepsis-quadruple-amputee-life-story/107438840",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r2/Z/6p.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff61147a6e44c51c108cbf6f700438ea1.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-03",
+   "minutes": 51,
    "level": "C1",
    "accent": "AU",
-   "desc": "Philosopher Roman Krznaric looks to 18th century Japan for recycling tips, tolerance in Medieval Spain, and the abolition of slavery in the Caribbean for concrete, do-able ways to improve our world. Roman Krznaric is an Australian-born, Oxford-based…"
+   "desc": "Mandy McCracken was a mum of small children when she fell terribly ill with sepsis. After her forearms and lower legs were amputated she began again, in an entirely different life. In 2013, Mandy was living in country Victoria with her husband and three kids…"
   },
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "How to build your support network | Raj Panjabi",
-   "url": "http://go.ted.com/rajpanjabi26",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3",
+   "title": "The clean energy juggernaut you didn’t know about | Barry Smitherman",
+   "url": "http://go.ted.com/barrysmitherman",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-03",
-   "minutes": 45,
+   "date": "2026-12-04",
+   "minutes": 16,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Physician Raj Panjabi knows a thing or two about navigating crises: he fled civil war as a child and, later in life, helped guide the United States’ pandemic response when he was senior director for global health security. In conversation with “TED Talks…"
+   "desc": "Texas pumps more oil and gas than any other state in America — yet on many days, more than half of its electricity comes from zero-carbon sources. Texas energy regulator Barry Smitherman explores how the Lone Star State became a surprising leader in wind…"
   },
   {
    "source": "SBS Learn English",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "What was coding?",
-   "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+   "title": "Should women be kings?",
+   "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-01",
+   "image": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-03",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon"
+   "desc": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon"
   }
  ]
 }
