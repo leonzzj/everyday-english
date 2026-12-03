@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-02T15:13:28.252Z",
+ "updatedAt": "2026-12-03T00:46:42.640Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
    "title": "Jensen Huang's Congress grilling",
    "url": "https://www.abc.net.au/listen/programs/abc-news-daily/jensen-huang-s-congress-grilling/107453184",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r0/Z/85.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F72b87dfaec0f36f5d2eb71b303ba9f58.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "audio": "https://traffic.megaphone.fm/TECO1089208485.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F2b25b438-ee63-11f1-afb0-bf8a34b5cf49%2Fimage%2F72b87dfaec0f36f5d2eb71b303ba9f58.png%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-03",
-   "minutes": 15,
+   "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Even before he'd stepped into the witness stand, Jensen Huang had publicised his opening statement, which was simply a denial. The Nvidia boss denied believing his mistress was a Chinese spy, denied sharing sensitive information with her, and insisted Nvidia…"
+   "desc": "Even before he'd stepped into the witness stand, Jensen Huang had publicised his opening statement, which was simply a denial.&nbsp; The Nvidia boss denied believing his mistress was a Chinese spy, denied sharing sensitive information with her, and insisted…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "How to squeeze all the juice out of retirement | Riley Moynes (re-release)",
-   "url": "https://audiocollective.ted.com/",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3",
+   "title": "How to build your support network | Raj Panjabi",
+   "url": "http://go.ted.com/rajpanjabi26",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-02",
-   "minutes": 16,
+   "date": "2026-12-03",
+   "minutes": 45,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Despite common belief, retirement takes more than financial planning. And while you may be beyond ready to go on permanent vacation, you also have to psychologically prepare for when the novelty wears off. Riley Moynes explains the four phases of retirement…"
+   "desc": "Physician Raj Panjabi knows a thing or two about navigating crises: he fled civil war as a child and, later in life, helped guide the United States’ pandemic response when he was senior director for global health security. In conversation with “TED Talks…"
   },
   {
    "source": "SBS Learn English",
