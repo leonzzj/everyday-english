@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T19:47:13.211Z",
+ "updatedAt": "2026-12-04T03:23:29.890Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,15 +17,15 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Encore: Waking up as a quadruple amputee",
-   "url": "https://www.abc.net.au/listen/programs/conversations/encore-mandy-mcracken-sepsis-quadruple-amputee-life-story/107438840",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r2/Z/6p.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff61147a6e44c51c108cbf6f700438ea1.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-03",
-   "minutes": 51,
+   "title": "7 Up to 70 Up: Behind the scenes of the famous documentary series",
+   "url": "https://www.abc.net.au/listen/programs/conversations/claire-lewis-producer-of-the-up-series/107440470",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r3/Z/a1.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc860f9fd7ba565763f64bad4bdeada64.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-04",
+   "minutes": 52,
    "level": "C1",
    "accent": "AU",
-   "desc": "Mandy McCracken was a mum of small children when she fell terribly ill with sepsis. After her forearms and lower legs were amputated she began again, in an entirely different life. In 2013, Mandy was living in country Victoria with her husband and three kids…"
+   "desc": "Claire Lewis on her working life as a producer of the 'Up' films, which began in 1964, following a group of 14 English children, filming them every 7 years until they turned 70. In each episode they shared their hopes and dreams, their failures, and revealed…"
   },
   {
    "source": "TED Talks Daily",
