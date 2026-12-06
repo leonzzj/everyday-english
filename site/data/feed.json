@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:22:34.321Z",
+ "updatedAt": "2026-12-06T10:38:47.853Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
-   "url": "http://go.ted.com/mikkohypponen",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3",
+   "title": "Sunday Pick: Laverne Cox | from Design Matters",
+   "url": "http://ted.com/podcasts",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-06",
-   "minutes": 17,
+   "minutes": 44,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security vulnerabilities come…"
+   "desc": "Laverne Cox—best known for her groundbreaking role as Sophia Burset on Orange Is the New Black—is an Emmy-winning actor, producer, advocate, and one of the defining cultural figures of our time. She joins live at the Pride Book Fair in New York City to…"
   },
   {
    "source": "SBS Learn English",
