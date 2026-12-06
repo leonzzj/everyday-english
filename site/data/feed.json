@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T10:58:01.420Z",
+ "updatedAt": "2026-12-06T00:22:34.321Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "A comedian's plan to break out of the algorithm | George Civeris",
-   "url": "http://go.ted.com/georgeciveris",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3",
+   "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
+   "url": "http://go.ted.com/mikkohypponen",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-05",
-   "minutes": 15,
+   "date": "2026-12-06",
+   "minutes": 17,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "In this quick-witted performance, comedian George Civeris offers his take on fixing American politics, breaking out of niche internet subcultures and getting back on the same page with your neighbors. Hosted on Acast. See acast.com/privacy for more…"
+   "desc": "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security vulnerabilities come…"
   },
   {
    "source": "SBS Learn English",
