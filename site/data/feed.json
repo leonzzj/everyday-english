@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T00:28:27.602Z",
+ "updatedAt": "2026-12-07T11:50:52.735Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -25,7 +25,7 @@
    "minutes": 52,
    "level": "C1",
    "accent": "AU",
-   "desc": "Dr Freya Jephcott travels the world whenever an unknown illness spreads. As a medical anthropologist and field epidemiologist, she works to name unrecognised sickness and stop the spread. Once, in Syria when a group of people fell ill with vomiting and…"
+   "desc": "Dr Freya Jephcott travels the world whenever an unknown illness spreads. As a medical anthropologist and field epidemiologist, she works to name unrecognised sickness and stop the spread. Once, in Syria when a group of people fell ill, Freya flew in and…"
   },
   {
    "source": "TED Talks Daily",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "When I vanished",
-   "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+   "title": "Permission to belong",
+   "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-04",
+   "image": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-07",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon"
+   "desc": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon"
   }
  ]
 }
