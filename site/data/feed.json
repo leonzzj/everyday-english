@@ -1,44 +1,44 @@
 {
- "updatedAt": "2026-12-07T11:50:52.735Z",
+ "updatedAt": "2026-12-08T06:10:48.296Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Are Ozempic-like pills the holy grail?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/are-ozempic-like-pills-the-holy-grail/107460942",
-   "audio": "https://traffic.megaphone.fm/TECO8629288001.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fd619c4ca-f187-11f1-9df6-7b39d7ff4c63%2Fimage%2Fba24002855c07608b4fb8aca87341a37.png%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-07",
+   "title": "What’s next for Israel after Netanyahu?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/what-s-next-for-israel-after-netanyahu/107471042",
+   "audio": "https://traffic.megaphone.fm/TECO5314298334.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F00e7e9c4-f251-11f1-9c81-eb8dcea89d1a%2Fimage%2F03f72c8c048169cacb5fc8072fec5b96.jpg%3Fixlib%3Drails-4.3.1%26max-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-08",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Ozempic-like drugs have already taken the world by storm with an estimated half a million Australians using them.&nbsp; Now a pill form of some GLP-1 weight loss drugs has hit Australian shelves, potentially making them appealing to more people.&nbsp…"
+   "desc": "Could Benjamin Netanayhu be about to lose his decades-long grip on power? Almost six weeks since Israelis went to the polls, the opposition leader, Gadi Eisenkot has declared he can form a coalition government and become the next Prime Minister. &nbsp; Today…"
   },
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Chasing disease, poisons and parasites — solving mysterious outbreaks",
-   "url": "https://www.abc.net.au/listen/programs/conversations/freya-jephcott-anthropology-epidemiology-ebola/107454552",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r5/Z/hc.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F94c6a1b0dcb3151125ed4a7e8e40ddb5.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-07",
-   "minutes": 52,
+   "title": "Encore: Ken Done's world of art, flowers and coral reefs",
+   "url": "https://www.abc.net.au/listen/programs/conversations/the-life-and-work-of-painter-and-designer-ken-done/107458340",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r6/Z/tr.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fca95ca936ba6f9d3d70e346c7fb153e3.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-08",
+   "minutes": 44,
    "level": "C1",
    "accent": "AU",
-   "desc": "Dr Freya Jephcott travels the world whenever an unknown illness spreads. As a medical anthropologist and field epidemiologist, she works to name unrecognised sickness and stop the spread. Once, in Syria when a group of people fell ill, Freya flew in and…"
+   "desc": "The iconic Australian painter on his raffish bush childhood, his first career in advertising and becoming a full-time artist in his 40s. Ken Done was born in Sydney and moved to country NSW when his Dad came back from serving in WW11. Growing up Ken roamed…"
   },
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Sunday Pick: Laverne Cox | from Design Matters",
-   "url": "http://ted.com/podcasts",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3",
+   "title": "Ethereum's cofounder on the future of crypto and AI | Vitalik Buterin",
+   "url": "http://go.ted.com/vitalikbuterin",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-06",
-   "minutes": 44,
+   "date": "2026-12-08",
+   "minutes": 18,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Laverne Cox—best known for her groundbreaking role as Sophia Burset on Orange Is the New Black—is an Emmy-winning actor, producer, advocate, and one of the defining cultural figures of our time. She joins live at the Pride Book Fair in New York City to…"
+   "desc": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money. In conversation with social technologist Divya Siddarth, he explores the bigger idea behind the technology and seeks…"
   },
   {
    "source": "SBS Learn English",
