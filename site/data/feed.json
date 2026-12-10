@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-09T15:10:22.364Z",
+ "updatedAt": "2026-12-10T07:47:02.469Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
    "title": "Why the Woolies cyber attack is just the start",
    "url": "https://www.abc.net.au/listen/programs/abc-news-daily/why-the-woolies-cyber-attack-is-just-the-start/107480566",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/ht.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff8f3b60697fef3935e8e42bb109d7491.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "audio": "https://traffic.megaphone.fm/TECO7477306262.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F56e0a1de-f3e3-11f1-bbea-a74570eb9e1c%2Fimage%2Ff8f3b60697fef3935e8e42bb109d7491.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-10",
-   "minutes": 16,
+   "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Woolworths is in damage control, while Australia Post has been forced to apologise after the latest wave of cyber attacks exposed the personal information of millions of Australians. It's the latest in a growing list of data breaches, and experts warn the…"
+   "desc": "Woolworths is in damage control, while Australia Post has been forced to apologise after the latest wave of cyber attacks exposed the personal information of millions of Australians.&nbsp; It's the latest in a growing list of data breaches, and experts warn…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
-   "url": "http://go.ted.com/christinecarter",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3",
+   "title": "How AI agents could change online shopping | Tom Gruber",
+   "url": "http://go.ted.com/tomgruber26",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-09",
-   "minutes": 15,
+   "date": "2026-12-10",
+   "minutes": 17,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "You know how resolutions often go: you set a goal and start strong ... then the motivation runs out and feelings of frustration and shame creep in. The struggle is real — but what if it doesn't have to be? Sociologist Christine Carter shares a simple step to…"
+   "desc": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don’t need. What if there’s another way? Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent that works…"
   },
   {
    "source": "SBS Learn English",
@@ -46,12 +46,12 @@
    "title": "#125 Returning or exchanging an item",
    "url": "https://www.sbs.com.au/language/english/en/podcast-episode/125-returning-or-exchanging-an-item-med/5qpfpfh9s",
    "audio": "https://sbs-podcast.streamguys1.com/sbs-learn-english/20261209060617_144823-english-71c28699-29e1-426e-8113-66474828826a.mp3?awCollectionId=sbs-learn-english&awGenre=EDUCATION&awEpisodeId=000001a2-056d-dea3-adea-6defe81b0000&dur_cat=3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fsbs-rss.streamguys1.com%2Fsbs-learn-english%2F20261209090559_636614-sbs-podcasts-learnenglish-3000x3000px-final.jpg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fsbs-rss.streamguys1.com%2Fsbs-learn-english%2F20261210162759_157917-sbs-podcasts-learnenglish-3000x3000px-final.jpg&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-09",
    "minutes": 9,
    "level": "B1–B2",
    "accent": "AU",
-   "desc": "Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about refund, exchange or store credit. Keep practising the phrases from this episode and test what you’ve learned with our quiz…"
+   "desc": "Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. Keep practising the phrases from this episode and test what you’ve learned with our quiz…"
   },
   {
    "source": "Breaking News English",
