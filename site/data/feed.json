@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-10T07:47:02.469Z",
+ "updatedAt": "2026-12-10T17:02:17.844Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Why the Woolies cyber attack is just the start",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/why-the-woolies-cyber-attack-is-just-the-start/107480566",
-   "audio": "https://traffic.megaphone.fm/TECO7477306262.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F56e0a1de-f3e3-11f1-bbea-a74570eb9e1c%2Fimage%2Ff8f3b60697fef3935e8e42bb109d7491.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-10",
-   "minutes": 17,
+   "title": "How Nvidia chips ended up in Russian drones",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/how-nvidia-chips-ended-up-in-russian-drones/107483878",
+   "audio": "https://traffic.megaphone.fm/TECO6389308591.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7f5ebe4c-f4ac-11f1-b51a-af9214c4cd3c%2Fimage%2Fe1dbbf4da569d0dfc0bb14fcbf3f6df2.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-11",
+   "minutes": 16,
    "level": "C1",
    "accent": "AU",
-   "desc": "Woolworths is in damage control, while Australia Post has been forced to apologise after the latest wave of cyber attacks exposed the personal information of millions of Australians.&nbsp; It's the latest in a growing list of data breaches, and experts warn…"
+   "desc": "The Jensen Huang scandal has had it all:&nbsp;sex, spying, smuggling and&nbsp;corruption. But at its heart is national security and concern over advanced Nvidia chips ending up in the hands of adversaries.&nbsp;&nbsp; Today, Anne Applebaum, a staff writer at…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "How AI agents could change online shopping | Tom Gruber",
-   "url": "http://go.ted.com/tomgruber26",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3",
+   "title": "Clean energy got 99% cheaper. Why aren’t we using it more? | Tom Steyer, Amy Harder",
+   "url": "http://go.ted.com/steyerharder",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-10",
-   "minutes": 17,
+   "date": "2026-12-11",
+   "minutes": 16,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don’t need. What if there’s another way? Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent that works…"
+   "desc": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom? Investor and climate activist Tom Steyer sits down with energy journalist Amy Harder…"
   },
   {
    "source": "SBS Learn English",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "The whole of capitalism",
-   "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+   "title": "Our vital systems",
+   "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-08",
+   "image": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-10",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon"
+   "desc": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon"
   }
  ]
 }
