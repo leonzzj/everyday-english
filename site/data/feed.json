@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T17:02:17.844Z",
+ "updatedAt": "2026-12-11T09:19:52.255Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,15 +17,15 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Lambros: The brothers who ran across Australia for their nans",
-   "url": "https://www.abc.net.au/listen/programs/conversations/lamble-brothers-lambro-running-across-australia/107464698",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/9c.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fead20f28605e1051eede8367154c64bc.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-09",
+   "title": "Dr Billy Garvey on being the best parent you can be, and rescuing lost boys",
+   "url": "https://www.abc.net.au/listen/programs/conversations/dr-billy-garvey-raising-boys-dad-co-regulation/107468018",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/i9.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F75f483cc5a21b6a0032b8612f45a95f2.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-11",
    "minutes": 53,
    "level": "C1",
    "accent": "AU",
-   "desc": "Aged 21 and 24, with no running background and little preparation, Stefan and Lachlan Lamble quit their jobs to run across Australia to raise money for cancer research. They kept running despite fractures, infections and broken bones. Stef and Lachie grew up…"
+   "desc": "The developmental paediatrician on recovering from his own difficult childhood, and his work with unsettled babies, teaching parents co-regulation and why we must delight in our kids. Billy works with boys who are isolated and at risk of continuing the…"
   },
   {
    "source": "TED Talks Daily",
