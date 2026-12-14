@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-14T08:06:11.846Z",
+ "updatedAt": "2026-12-14T17:45:38.635Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Surviving Bondi one year on",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/surviving-bondi-one-year-on/107488374",
-   "audio": "https://traffic.megaphone.fm/TECO5274326354.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fff7cc5c6-f707-11f1-ada2-73eb51362634%2Fimage%2Fa59902d3e39f499e59439166f9e3245e.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-14",
+   "title": "El Niño is about to peak. Then what?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/el-ni%C3%B1o-is-about-to-peak-then-what/107498192",
+   "audio": "https://traffic.megaphone.fm/TECO3897936993.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F2b9df69c-f7d1-11f1-ac89-63de5f6e6f40%2Fimage%2Fd9c4f33386cdca96ebcdae47859081a5.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-15",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Warning: This episode contains content some may find distressing. Support is available through Lifeline on 13 11 14. One year ago, hundreds of Jewish Australians gathered at Bondi Beach for Chanukah by the Sea. &nbsp; The of celebration joy and light turned…"
+   "desc": "As much of the country swelters though another December heatwave, the threat of the super El Niño is looming large and it's about to peak.&nbsp; So, will we see a repeat of the hot and dry conditions that helped fuel some of our most devastating bushfires?…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Sunday Pick: How to host a great dinner party (w/ Phoebe Lapine) | from How to Be a Better Human",
-   "url": "http://ted.com/podcasts",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1796832276035-5c758565-e7af-4bea-8c6b-61e4b064aeb2.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-13",
-   "minutes": 43,
+   "title": "What we can learn from parents with disabilities | Marjorie Aunos",
+   "url": "http://go.ted.com/marjorieaunos",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-15",
+   "minutes": 18,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "If you’re planning on hosting (or attending) a party for the holiday season, you might be feeling the pressure to create the perfect meal to impress your guests. What if you could let go of expectations and embrace the joy of sharing food with others? Phoebe…"
+   "desc": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that’s because they’re offering the right answers to the wrong questions.…"
   },
   {
    "source": "SBS Learn English",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "The vindication of Ernst Mach?",
-   "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+   "title": "Liberal absolutism",
+   "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-11",
+   "image": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-14",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon"
+   "desc": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon"
   }
  ]
 }
