@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:45:38.635Z",
+ "updatedAt": "2026-12-15T14:15:38.852Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,15 +17,15 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Best of 2026: The life of Australia's best known private investigator",
-   "url": "https://www.abc.net.au/listen/programs/conversations/ken-gamble-private-investigator-best-of-2026/107265470",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/th.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F77b6833ea4fb1b45654d594efb2d256a.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-14",
-   "minutes": 52,
+   "title": "Best of 2026: The doctor, the near-death experience, and the saint-in-waiting",
+   "url": "https://www.abc.net.au/listen/programs/conversations/best-of-2026-kate-clinch/107265468",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/b2.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F946e2e37e84572c18d74e30b714ea3c1.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-15",
+   "minutes": 51,
    "level": "C1",
    "accent": "AU",
-   "desc": "Ken Gamble loves the jobs others have give up on, from tracking down the humans behind online scams to bringing his expertise to high profile missing person cases. He was born in Mt Isa and spent part of his childhood living in a remote outback pub and by the…"
+   "desc": "After a near-death experience, Kate Clinch became drawn into the astonishing, gothic story of a young Australian woman named Eileen O'Connor, who is buried under the floorboards of a home in Coogee. Kate was working as a GP in country South Australia when an…"
   },
   {
    "source": "TED Talks Daily",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "Liberal absolutism",
-   "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+   "title": "Structural limits",
+   "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-14",
+   "image": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-15",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon"
+   "desc": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon"
   }
  ]
 }
