@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-15T14:15:38.852Z",
+ "updatedAt": "2026-12-15T21:55:14.393Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "El Niño is about to peak. Then what?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/el-ni%C3%B1o-is-about-to-peak-then-what/107498192",
-   "audio": "https://traffic.megaphone.fm/TECO3897936993.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F2b9df69c-f7d1-11f1-ac89-63de5f6e6f40%2Fimage%2Fd9c4f33386cdca96ebcdae47859081a5.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-15",
+   "title": "Should companies pay up for data breaches?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/should-companies-pay-up-for-data-breaches/107503308",
+   "audio": "https://traffic.megaphone.fm/TECO7083890513.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F55c96b1c-f89a-11f1-bb7b-fffdd81a33f1%2Fimage%2F556f9f101342b0149aae5d08e6233a3a.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-16",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "As much of the country swelters though another December heatwave, the threat of the super El Niño is looming large and it's about to peak.&nbsp; So, will we see a repeat of the hot and dry conditions that helped fuel some of our most devastating bushfires?…"
+   "desc": "Supply shortages, empty supermarket shelves and fears of panic buying -- all ahead of the Christmas rush. Woolworths is warning of a 'difficult few days' ahead, as it scrambles to replenish its stock after a data breach forced its online platforms offline for…"
   },
   {
    "source": "Conversations",
@@ -30,28 +30,28 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "What we can learn from parents with disabilities | Marjorie Aunos",
-   "url": "http://go.ted.com/marjorieaunos",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3",
+   "title": "The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen",
+   "url": "http://go.ted.com/davidandmatt",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-15",
-   "minutes": 18,
+   "date": "2026-12-16",
+   "minutes": 48,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that’s because they’re offering the right answers to the wrong questions.…"
+   "desc": "What did Earth sound like before life emerged? Biologist David George Haskell and field recordist Matthew Mikkelsen tell the four-billion-year story of sound on our planet, from the wilds of the Amazon rainforest to the depths of the Pacific Ocean. Tune in to…"
   },
   {
    "source": "SBS Learn English",
    "kind": "listen",
-   "title": "#125 Returning or exchanging an item",
-   "url": "https://www.sbs.com.au/language/english/en/podcast-episode/125-returning-or-exchanging-an-item-med/5qpfpfh9s",
-   "audio": "https://sbs-podcast.streamguys1.com/sbs-learn-english/20261209060617_144823-english-71c28699-29e1-426e-8113-66474828826a.mp3?awCollectionId=sbs-learn-english&awGenre=EDUCATION&awEpisodeId=000001a2-056d-dea3-adea-6defe81b0000&dur_cat=3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fsbs-rss.streamguys1.com%2Fsbs-learn-english%2F20261210162759_157917-sbs-podcasts-learnenglish-3000x3000px-final.jpg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-09",
-   "minutes": 9,
+   "title": "Summer English: Festive moments | Talking about holidays",
+   "url": "https://www.sbs.com.au/language/english/en/podcast-episode/summer-english-festive-moments-talking-about-holidays-med/thrsm678h",
+   "audio": "https://sbs-podcast.streamguys1.com/sbs-learn-english/20261216060147_762804-english-91ccc4bf-1721-482b-8fbc-b65c13b6763b.mp3?awCollectionId=sbs-learn-english&awGenre=EDUCATION&awEpisodeId=000001a2-10ef-df7e-a3e7-57ffa7470000&dur_cat=3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fsbs-rss.streamguys1.com%2Fsbs-learn-english%2F20261216060152_289510-sbs-podcasts-learnenglish-3000x3000px-final.jpg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-16",
+   "minutes": 15,
    "level": "B1–B2",
    "accent": "AU",
-   "desc": "Learn everyday English useful for taking an item back to a shop. Practise explaining why an item isn't right for you, and asking about a refund, exchange or store credit. Keep practising the phrases from this episode and test what you’ve learned with our quiz…"
+   "desc": "Learn how to talk about a recent holiday or trip. Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish"
   },
   {
    "source": "Breaking News English",
