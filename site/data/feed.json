@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T21:55:14.393Z",
+ "updatedAt": "2026-12-16T08:44:56.542Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,15 +17,15 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Best of 2026: The doctor, the near-death experience, and the saint-in-waiting",
-   "url": "https://www.abc.net.au/listen/programs/conversations/best-of-2026-kate-clinch/107265468",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/b2.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F946e2e37e84572c18d74e30b714ea3c1.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-15",
-   "minutes": 51,
+   "title": "Best of 2026: Zadie Smith on life in her 50s",
+   "url": "https://www.abc.net.au/listen/programs/conversations/best-of-zadie-smith-writer-being-50-iconic-novelist-essays/107265870",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/ll.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2e71dfdca30dc6f453561f6ff889925f.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-16",
+   "minutes": 48,
    "level": "C1",
    "accent": "AU",
-   "desc": "After a near-death experience, Kate Clinch became drawn into the astonishing, gothic story of a young Australian woman named Eileen O'Connor, who is buried under the floorboards of a home in Coogee. Kate was working as a GP in country South Australia when an…"
+   "desc": "The acclaimed UK writer brings her trademark intelligence and wit to the subject of midlife and talks about growing up in North West London, where she's returned to live with her own family. Zadie Smith became a worldwide sensation with the publication of her…"
   },
   {
    "source": "TED Talks Daily",
