@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-17T08:40:15.802Z",
+ "updatedAt": "2026-12-17T22:21:10.469Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "How Putin's war is spreading across Europe",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/how-putin-s-war-is-spreading-across-europe/107507296",
-   "audio": "https://traffic.megaphone.fm/TECO1429650865.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7e835b7a-f963-11f1-9f9a-9799e6972f87%2Fimage%2Fe3b70d00b4ce32b6a476e3f3ad56e4e8.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-17",
+   "title": "The anatomy of a cyber attack",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/the-anatomy-of-a-cyber-attack/107511912",
+   "audio": "https://traffic.megaphone.fm/TECO3715727691.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fa854d1e4-fa2c-11f1-9fa7-875dd6746ac1%2Fimage%2F6e24fe3bcbb87d5f7ee621e3563dc54f.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-18",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "European leaders watched on as Vladimir Putin defended Russia's war in Ukraine at the G20 summit this week. But the conflict – which has been going for almost five years – is increasingly spilling beyond the borders of Ukraine as Russia wages a shadow war on…"
+   "desc": "Woolworths' online shopping won't be back until next year as the supermarket continues its painstaking recovery from the cyber attack that brought its online systems down two weeks ago.&nbsp;&nbsp; But what actually happens when hackers get inside a company's…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Meet the chemists saving endangered animals | Tim Cernak",
-   "url": "http://go.ted.com/timcernak",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3",
+   "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
+   "url": "http://go.ted.com/janelleanpersaud",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-17",
-   "minutes": 9,
+   "date": "2026-12-18",
+   "minutes": 15,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a new field that aims to make life-saving drugs for sea…"
+   "desc": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen to countries like hers. She explores what it takes for young democracies to…"
   },
   {
    "source": "SBS Learn English",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "Structural limits",
-   "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+   "title": "The afterlife of certainty",
+   "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-15",
+   "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-17",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon"
+   "desc": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon"
   }
  ]
 }
