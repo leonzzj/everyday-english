@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-16T13:37:22.661Z",
+ "updatedAt": "2026-12-17T00:26:41.489Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Should companies pay up for data breaches?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/should-companies-pay-up-for-data-breaches/107503308",
-   "audio": "https://traffic.megaphone.fm/TECO7083890513.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F55c96b1c-f89a-11f1-bb7b-fffdd81a33f1%2Fimage%2F556f9f101342b0149aae5d08e6233a3a.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-16",
+   "title": "How Putin's war is spreading across Europe",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/how-putin-s-war-is-spreading-across-europe/107507296",
+   "audio": "https://traffic.megaphone.fm/TECO1429650865.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7e835b7a-f963-11f1-9f9a-9799e6972f87%2Fimage%2Fe3b70d00b4ce32b6a476e3f3ad56e4e8.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-17",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Supply shortages, empty supermarket shelves and fears of panic buying -- all ahead of the Christmas rush. Woolworths is warning of a 'difficult few days' ahead, as it scrambles to replenish its stock after a data breach forced its online platforms offline for…"
+   "desc": "European leaders watched on as Vladimir Putin defended Russia's war in Ukraine at the G20 summit this week. But the conflict – which has been going for almost five years – is increasingly spilling beyond the borders of Ukraine as Russia wages a shadow war on…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen",
-   "url": "http://go.ted.com/davidandmatt",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3",
+   "title": "Meet the chemists saving endangered animals | Tim Cernak",
+   "url": "http://go.ted.com/timcernak",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-16",
-   "minutes": 48,
+   "date": "2026-12-17",
+   "minutes": 9,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "What did Earth sound like before life emerged? Biologist David George Haskell and field recordist Matthew Mikkelsen tell the four-billion-year story of sound on our planet, from the wilds of the Amazon rainforest to the depths of the Pacific Ocean. Tune in to…"
+   "desc": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a new field that aims to make life-saving drugs for sea…"
   },
   {
    "source": "SBS Learn English",
