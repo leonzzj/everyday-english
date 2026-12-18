@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:33:56.002Z",
+ "updatedAt": "2026-12-18T22:15:52.838Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
-   "url": "http://go.ted.com/janelleanpersaud",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3",
+   "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+   "url": "http://go.ted.com/emmanuellagarrigue",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-18",
-   "minutes": 15,
+   "minutes": 13,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen to countries like hers. She explores what it takes for young democracies to…"
+   "desc": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund that invests in climate solutions, he busts the myth of the “green premium” and…"
   },
   {
    "source": "SBS Learn English",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "The afterlife of certainty",
-   "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+   "title": "Doulas at the threshold",
+   "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-17",
+   "image": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-18",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon"
+   "desc": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon"
   }
  ]
 }
