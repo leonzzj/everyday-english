@@ -1,31 +1,31 @@
 {
- "updatedAt": "2026-12-17T22:21:10.469Z",
+ "updatedAt": "2026-12-18T08:33:56.002Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "The anatomy of a cyber attack",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/the-anatomy-of-a-cyber-attack/107511912",
-   "audio": "https://traffic.megaphone.fm/TECO3715727691.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fa854d1e4-fa2c-11f1-9fa7-875dd6746ac1%2Fimage%2F6e24fe3bcbb87d5f7ee621e3563dc54f.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "title": "The failures exposed in the Antisemitism Royal Commission",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/the-failures-exposed-in-the-antisemitism-royal-commission/107516966",
+   "audio": "https://traffic.megaphone.fm/TECO3423336071.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7929adce-faac-11f1-b6f7-b348d2028f26%2Fimage%2F4e62b5e786f35480ac156e6873286813.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-18",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Woolworths' online shopping won't be back until next year as the supermarket continues its painstaking recovery from the cyber attack that brought its online systems down two weeks ago.&nbsp;&nbsp; But what actually happens when hackers get inside a company's…"
+   "desc": "Could Australia's deadliest terror attack&nbsp;have&nbsp;been prevented?&nbsp; More than one year after the Bondi terror attack, the Royal Commission on Antisemitism and Social Cohesion has delivered its final report with&nbsp;more than 70…"
   },
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Best of 2026: Drought, depression and asking for help",
-   "url": "https://www.abc.net.au/listen/programs/conversations/conversations-best-of-2026-brendan-cullen/107265672",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/9e.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d93e20e0c6f24aa002c175736397849.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-17",
-   "minutes": 53,
+   "title": "Best of 2026: The secret life of a hostage negotiator",
+   "url": "https://www.abc.net.au/listen/programs/conversations/conversations/107265414",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/ib.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac846745202bc5eebe81b05d60c3fe6.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-18",
+   "minutes": 50,
    "level": "C1",
    "accent": "AU",
-   "desc": "For years, Brendan Cullen was known around Broken Hill as the happy man who ran thousands of ewes across tens of thousands of hectares with a smile. What they didn't see was the guy crying in a room by himself, drinking himself stupid, thinking he wasn't…"
+   "desc": "Hostage negotiation isn't at all like what you see in Hollywood blockbusters. There is no lying, no promise-making, not even any names. Vince Hurley has only one task—trying to make a deep, human connection with a complete stranger. Content Warning: this…"
   },
   {
    "source": "TED Talks Daily",
