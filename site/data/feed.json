@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:13:40.038Z",
+ "updatedAt": "2026-12-19T21:33:06.942Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-   "url": "http://go.ted.com/emmanuellagarrigue",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3",
+   "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+   "url": "http://go.ted.com/charlesduhigg",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
    "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-18",
-   "minutes": 13,
+   "date": "2026-12-20",
+   "minutes": 15,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund that invests in climate solutions, he busts the myth of the “green premium” and…"
+   "desc": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to have more meaningful conversations, sharing a simple yet…"
   },
   {
    "source": "SBS Learn English",
