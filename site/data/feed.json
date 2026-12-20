@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-20T08:30:24.802Z",
+ "updatedAt": "2026-12-20T21:49:57.663Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "The failures exposed in the Antisemitism Royal Commission",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/the-failures-exposed-in-the-antisemitism-royal-commission/107516966",
-   "audio": "https://traffic.megaphone.fm/TECO3423336071.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7929adce-faac-11f1-b6f7-b348d2028f26%2Fimage%2F4e62b5e786f35480ac156e6873286813.png%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-18",
-   "minutes": 17,
+   "title": "Should we ban AI intimacy?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/should-we-ban-ai-intimacy/107409864",
+   "audio": "https://traffic.megaphone.fm/TECO6530168810.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F25bf14ca-fc88-11f1-9a92-3b38a6c26957%2Fimage%2F1232efbccbd7554a77d8100078750c06.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-21",
+   "minutes": 19,
    "level": "C1",
    "accent": "AU",
-   "desc": "Could Australia's deadliest terror attack&nbsp;have&nbsp;been prevented?&nbsp; More than one year after the Bondi terror attack, the Royal Commission on Antisemitism and Social Cohesion has delivered its final report with&nbsp;more than 70…"
+   "desc": "Increasingly, people are turning to chatbots for emotional support, companionship and even romance.&nbsp; And in some cases AI is becoming a substitute for human connection.&nbsp; Today, sociologist Sherry Turkle, author of Artificial Intimacy: Who We Become…"
   },
   {
    "source": "Conversations",
@@ -56,15 +56,15 @@
   {
    "source": "Breaking News English",
    "kind": "read",
-   "title": "Canada to create its first \"spy agency\" (Level 6)",
-   "url": "https://breakingnewsenglish.com/2612/261214-canada-spy-service.html",
+   "title": "Star of Bethlehem may not have existed, says study (Level 6)",
+   "url": "https://breakingnewsenglish.com/2612/261221-star-of-bethlehem.html",
    "audio": "",
    "image": "",
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "minutes": 10,
    "level": "B2–C1",
    "accent": "",
-   "desc": "Dec 14, 2026. Canada has announced it will create its first foreign \"spy\" service."
+   "desc": "Dec 21, 2026. A historian of astronomy from MIT suggests that the Star of Bethlehem may not have existed."
   },
   {
    "source": "Aeon",
