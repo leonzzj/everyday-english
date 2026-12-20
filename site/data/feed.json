@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:33:06.942Z",
+ "updatedAt": "2026-12-20T08:30:24.802Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-   "url": "http://go.ted.com/charlesduhigg",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant",
+   "url": "http://ted.com/podcasts",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797365385707-825aab82-f6ea-497c-b8c7-618a9f609a48.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-20",
-   "minutes": 15,
+   "minutes": 29,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to have more meaningful conversations, sharing a simple yet…"
+   "desc": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam sits down with the dynamic duo at the World Economic Forum in Davos to discuss the…"
   },
   {
    "source": "SBS Learn English",
