@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:49:57.663Z",
+ "updatedAt": "2026-12-21T09:18:29.782Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,15 +17,15 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Best of 2026: The secret life of a hostage negotiator",
-   "url": "https://www.abc.net.au/listen/programs/conversations/conversations/107265414",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/ib.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac846745202bc5eebe81b05d60c3fe6.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-18",
-   "minutes": 50,
+   "title": "PRODUCER'S PICK: From an iron lung to the page — Gayle’s life in comics and words",
+   "url": "https://www.abc.net.au/listen/programs/conversations/gayle-kennedy-producers-pick/107265398",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/hi.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33dd713d398abe4213d8e9a8d02c57a2.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-21",
+   "minutes": 53,
    "level": "C1",
    "accent": "AU",
-   "desc": "Hostage negotiation isn't at all like what you see in Hollywood blockbusters. There is no lying, no promise-making, not even any names. Vince Hurley has only one task—trying to make a deep, human connection with a complete stranger. Content Warning: this…"
+   "desc": "Wongaibon woman, Gayle Kennedy tells the story of her childhood, punctuated by years of treatment for polio. A bright child, she blitzed school and was drawn to comic book writing, which led to an award-winning career as an author. Gayle was two when she…"
   },
   {
    "source": "TED Talks Daily",
