@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-22T09:17:20.293Z",
+ "updatedAt": "2026-12-22T23:25:08.195Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "When will humanoid robots clean our homes?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/when-will-humanoid-robots-clean-our-homes/107410000",
-   "audio": "https://traffic.megaphone.fm/TECO4869934186.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F4f196892-fd51-11f1-930a-ef9a993665c5%2Fimage%2Faee698c1ba6dfde83fb6c0f1080f9137.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-22",
-   "minutes": 18,
+   "title": "Can we really put data centres in space?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/can-we-really-put-data-centres-in-space/107410204",
+   "audio": "https://traffic.megaphone.fm/TECO2292655710.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7d5af634-fe1a-11f1-905f-b3dd32ffab16%2Fimage%2F7a6f51a0791996c86129c4dd0e334580.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-23",
+   "minutes": 16,
    "level": "C1",
    "accent": "AU",
-   "desc": "How soon will we have humanoid robots in our homes?&nbsp;&nbsp; Outsourcing the cooking, the cleaning or the laundry sounds pretty good and robots have come a long way. But is having AI robots taking over the mundane tasks really what we should be aiming…"
+   "desc": "It's an idea being pursued by Elon Musk and other tech entrepreneurs, who see an opportunity to move some of the world's computing infrastructure into orbit. &nbsp; Musk thinks it could be possible within five years. But is putting data centres in space…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
-   "url": "http://go.ted.com/ericquintane",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2Fshow-cover.png&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-22",
-   "minutes": 18,
+   "title": "My $60 million science experiment | Mark Rober (re-release)",
+   "url": "http://go.ted.com/markrober",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797526115770-16c5f79f-aa16-4ab1-b75a-268320b07896.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-23",
+   "minutes": 16,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden relational traps woven into the fabric of work — and explores how connection…"
+   "desc": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers. That's why he's spending 60 million…"
   },
   {
    "source": "SBS Learn English",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "The hominin in the mirror",
-   "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+   "title": "Mapping our dynamic minds",
+   "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-21",
+   "image": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-22",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon"
+   "desc": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon"
   }
  ]
 }
