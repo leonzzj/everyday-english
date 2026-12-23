@@ -1,31 +1,31 @@
 {
- "updatedAt": "2026-12-23T08:56:35.345Z",
+ "updatedAt": "2026-12-23T23:21:29.059Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Can we really put data centres in space?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/can-we-really-put-data-centres-in-space/107410204",
-   "audio": "https://traffic.megaphone.fm/TECO2292655710.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7d5af634-fe1a-11f1-905f-b3dd32ffab16%2Fimage%2F7a6f51a0791996c86129c4dd0e334580.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-23",
+   "title": "Could AI become conscious?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/could-ai-become-conscious/107410386",
+   "audio": "https://traffic.megaphone.fm/TECO6842239974.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fa72c1604-fee3-11f1-9127-e72ebfb792d6%2Fimage%2Facb50b2b168f622dd87d2ca37fd144da.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-24",
    "minutes": 16,
    "level": "C1",
    "accent": "AU",
-   "desc": "It's an idea being pursued by Elon Musk and other tech entrepreneurs, who see an opportunity to move some of the world's computing infrastructure into orbit. &nbsp; Musk thinks it could be possible within five years. But is putting data centres in space…"
+   "desc": "Could artificial intelligence one day become conscious?&nbsp; It might sound like science fiction, but some of the most powerful figures in the tech industry believe AI has feelings and will need moral guidance.&nbsp; Today, Elizabeth Dias, the national…"
   },
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "PRODUCER'S PICK: Finding love, compassion and God after a lifetime of drugs and crime",
-   "url": "https://www.abc.net.au/listen/programs/conversations/conversations/107265410",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/qt/Z/v9.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3916b845ea646ec6c2106e03cda484b.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-22",
+   "title": "PRODUCER'S PICK: Loving and losing my adventurer husband and what came next",
+   "url": "https://www.abc.net.au/listen/programs/conversations/vicki-mcauley-on-her-husbands-fatal-ocean-crossing/107265442",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rl/Z/g1.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F698cfe3ff0ecd929d620ee13829f5b87.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-23",
    "minutes": 53,
    "level": "C1",
    "accent": "AU",
-   "desc": "For 40 years, crime was the only constant in Lincoln Lynch’s life, until a prison stint forced him to look inward and change the trajectory of his life for good. His young mum went to prison for dealing drugs when Lincoln was little, and eventually he…"
+   "desc": "Vicki McAuley's husband Andrew tried to do something no one had ever done before, paddle a kayak alone across the dangerous Tasman Sea from Australia to New Zealand. In January 2007, Vicki beloved husband Andrew, set off on an adventure to become the first…"
   },
   {
    "source": "TED Talks Daily",
