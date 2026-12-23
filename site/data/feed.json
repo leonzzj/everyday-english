@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:25:08.195Z",
+ "updatedAt": "2026-12-23T08:56:35.345Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "My $60 million science experiment | Mark Rober (re-release)",
-   "url": "http://go.ted.com/markrober",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797526115770-16c5f79f-aa16-4ab1-b75a-268320b07896.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+   "url": "http://go.ted.com/mayahiga",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797526598381-b9d37ad5-b31c-4848-8418-2fd15c401278.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2026-12-23",
-   "minutes": 16,
+   "minutes": 12,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers. That's why he's spending 60 million…"
+   "desc": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with dozens of rescued animals and cameras livestreaming…"
   },
   {
    "source": "SBS Learn English",
