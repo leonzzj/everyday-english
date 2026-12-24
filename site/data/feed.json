@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:21:29.059Z",
+ "updatedAt": "2026-12-24T09:03:13.076Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,28 +17,28 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "PRODUCER'S PICK: Loving and losing my adventurer husband and what came next",
-   "url": "https://www.abc.net.au/listen/programs/conversations/vicki-mcauley-on-her-husbands-fatal-ocean-crossing/107265442",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rl/Z/g1.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F698cfe3ff0ecd929d620ee13829f5b87.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-23",
-   "minutes": 53,
+   "title": "PRODUCER'S PICK: A boy called Little Chilli — flavour, migration and unexpected love",
+   "url": "https://www.abc.net.au/listen/programs/conversations/tony-tan-producers-pick/107265702",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/hn.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3a044f958fa4bcef5c987bc6d8589c37.jpg%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-24",
+   "minutes": 48,
    "level": "C1",
    "accent": "AU",
-   "desc": "Vicki McAuley's husband Andrew tried to do something no one had ever done before, paddle a kayak alone across the dangerous Tasman Sea from Australia to New Zealand. In January 2007, Vicki beloved husband Andrew, set off on an adventure to become the first…"
+   "desc": "Tony Tan’s parents pinned their hopes on him when they sent him from home in Malaysia to Melbourne to become a white collar professional in the 1970s. There he found “funny smelling cigarettes”, a lovely man called Terry and a destiny he couldn’t escape. Tony…"
   },
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-   "url": "http://go.ted.com/mayahiga",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797526598381-b9d37ad5-b31c-4848-8418-2fd15c401278.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-23",
-   "minutes": 12,
+   "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
+   "url": "http://go.ted.com/christianbusch",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797526690703-06e0c05b-6514-4478-bf1a-1807de0fad9b.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-24",
+   "minutes": 16,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with dozens of rescued animals and cameras livestreaming…"
+   "desc": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design. Drawing on more than a decade of scientific research, he explores how people can…"
   },
   {
    "source": "SBS Learn English",
