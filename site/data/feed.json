@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T09:03:13.076Z",
+ "updatedAt": "2026-12-24T23:08:50.012Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -69,15 +69,15 @@
   {
    "source": "Aeon",
    "kind": "read",
-   "title": "Mapping our dynamic minds",
-   "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+   "title": "What is a non-foolish risk?",
+   "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
    "audio": "",
-   "image": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=480&quality=75&format=auto",
-   "date": "2026-12-22",
+   "image": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=480&quality=75&format=auto",
+   "date": "2026-12-24",
    "minutes": 20,
    "level": "C1+",
    "accent": "",
-   "desc": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon"
+   "desc": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon"
   }
  ]
 }
