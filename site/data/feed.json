@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T09:16:16.624Z",
+ "updatedAt": "2026-12-25T23:06:23.949Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
-   "url": "http://go.ted.com/christianbusch",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797526690703-06e0c05b-6514-4478-bf1a-1807de0fad9b.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-24",
-   "minutes": 16,
+   "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
+   "url": "http://go.ted.com/allyouneedislove",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797526762888-f1d70c09-985c-4fc2-9c2b-1cdaf30b6a56.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-26",
+   "minutes": 18,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design. Drawing on more than a decade of scientific research, he explores how people can…"
+   "desc": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces together an iconic song with the VSO School of Music Orchestra (and a little…"
   },
   {
    "source": "SBS Learn English",
