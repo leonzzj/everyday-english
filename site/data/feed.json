@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-27T09:05:30.319Z",
+ "updatedAt": "2026-12-27T22:33:06.040Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "Could AI become conscious?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/could-ai-become-conscious/107410386",
-   "audio": "https://traffic.megaphone.fm/TECO6842239974.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fa72c1604-fee3-11f1-9127-e72ebfb792d6%2Fimage%2Facb50b2b168f622dd87d2ca37fd144da.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-24",
-   "minutes": 16,
+   "title": "2026 Picks: How China Shock 2.0 will reshape the world",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-how-china-shock-2-0-will-reshape-the-world/107407800",
+   "audio": "https://traffic.megaphone.fm/TECO6523961642.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F4f500f08-0208-11f2-b6a0-abf723145630%2Fimage%2F90b9f5b871b80c82846801aff6e35e28.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-28",
+   "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "Could artificial intelligence one day become conscious?&nbsp; It might sound like science fiction, but some of the most powerful figures in the tech industry believe AI has feelings and will need moral guidance.&nbsp; Today, Elizabeth Dias, the national…"
+   "desc": "In the 2000s, a wave of cheap Chinese goods that flooded global markets and wiped out manufacturing jobs became known as the China Shock. &nbsp; Now it's sequel, China Shock 2.0 has arrived. &nbsp; But this time, China isn't just exporting cheap goods. It's…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-   "url": "http://go.ted.com/tomsullam",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797527032513-68915320-759e-482f-9ca8-5ce1f2c24b07.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-27",
-   "minutes": 15,
+   "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+   "url": "http://go.ted.com/billmckibben",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797527192158-0e300502-769e-4d32-b79e-0f6898eadf36.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-28",
+   "minutes": 37,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance between humans and nature. The result? A joyful case for caring about what we're at…"
+   "desc": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged, making it cheaper than ever to power the world…"
   },
   {
    "source": "SBS Learn English",
