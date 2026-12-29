@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-29T09:47:48.272Z",
+ "updatedAt": "2026-12-29T23:49:50.375Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "2026 Picks: The renewed obsession with living longer",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-the-renewed-obsession-with-living-longer/107407934",
-   "audio": "https://traffic.megaphone.fm/TECO2352185560.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7d35a968-02d1-11f2-9cfd-0b69908ba911%2Fimage%2F4ea00ec465202f39ee036aaca524dd43.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-29",
+   "title": "2026 Picks: Are Chinese EVs a national security risk?",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-are-chinese-evs-a-national-security-risk/107407998",
+   "audio": "https://traffic.megaphone.fm/TECO7817776670.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fa73cc632-039a-11f2-8c39-83f51aa436bc%2Fimage%2F8c3d956cfb1fb1be2e8083e7737a1252.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-30",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "For thousands of years the question of extending life or living forever has occupied minds. &nbsp; But now it’s taken on a new life, from peptides, to IV drips and&nbsp;experimental treatments targeting the heart or kidneys,&nbsp;there’s a buzz around…"
+   "desc": "Relatively cheap EVs from China are increasingly seen on Australian roads. &nbsp; But you won’t find many in the US, because of&nbsp;hefty tariffs and bans due to national security concerns.&nbsp; Now Swedish based, but Chinese owned Polestar is set to stop…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-   "url": "http://go.ted.com/sandramatz",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797528391187-ea08a5dc-8660-4ff0-9518-d8eb34d33576.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-29",
-   "minutes": 17,
+   "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
+   "url": "http://go.ted.com/milestaylor",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241bb0da3f9ce27dbb720c/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797528773842-98a04253-4177-4744-99fb-f4b90b152462.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-30",
+   "minutes": 22,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist Sandra Matz reveals how AI models limit what you see, discover and try, subtly…"
+   "desc": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life. Drawing on his experience inside government and living the consequences of speaking…"
   },
   {
    "source": "SBS Learn English",
