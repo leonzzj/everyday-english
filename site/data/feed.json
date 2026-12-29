@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-28T10:01:28.670Z",
+ "updatedAt": "2026-12-29T02:01:15.648Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "2026 Picks: How China Shock 2.0 will reshape the world",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-how-china-shock-2-0-will-reshape-the-world/107407800",
-   "audio": "https://traffic.megaphone.fm/TECO6523961642.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F4f500f08-0208-11f2-b6a0-abf723145630%2Fimage%2F90b9f5b871b80c82846801aff6e35e28.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-28",
+   "title": "2026 Picks: The renewed obsession with living longer",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-the-renewed-obsession-with-living-longer/107407934",
+   "audio": "https://traffic.megaphone.fm/TECO2352185560.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2F7d35a968-02d1-11f2-9cfd-0b69908ba911%2Fimage%2F4ea00ec465202f39ee036aaca524dd43.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-29",
    "minutes": 17,
    "level": "C1",
    "accent": "AU",
-   "desc": "In the 2000s, a wave of cheap Chinese goods that flooded global markets and wiped out manufacturing jobs became known as the China Shock. &nbsp; Now it's sequel, China Shock 2.0 has arrived. &nbsp; But this time, China isn't just exporting cheap goods. It's…"
+   "desc": "For thousands of years the question of extending life or living forever has occupied minds. &nbsp; But now it’s taken on a new life, from peptides, to IV drips and&nbsp;experimental treatments targeting the heart or kidneys,&nbsp;there’s a buzz around…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
-   "url": "http://go.ted.com/billmckibben",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797527192158-0e300502-769e-4d32-b79e-0f6898eadf36.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-28",
-   "minutes": 37,
+   "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+   "url": "http://go.ted.com/sandramatz",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797528391187-ea08a5dc-8660-4ff0-9518-d8eb34d33576.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-29",
+   "minutes": 17,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged, making it cheaper than ever to power the world…"
+   "desc": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist Sandra Matz reveals how AI models limit what you see, discover and try, subtly…"
   },
   {
    "source": "SBS Learn English",
