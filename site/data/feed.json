@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-30T09:39:40.206Z",
+ "updatedAt": "2026-12-30T23:52:00.376Z",
  "items": [
   {
    "source": "ABC News Daily",
    "kind": "listen",
-   "title": "2026 Picks: Are Chinese EVs a national security risk?",
-   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-are-chinese-evs-a-national-security-risk/107407998",
-   "audio": "https://traffic.megaphone.fm/TECO7817776670.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fa73cc632-039a-11f2-8c39-83f51aa436bc%2Fimage%2F8c3d956cfb1fb1be2e8083e7737a1252.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-30",
-   "minutes": 17,
+   "title": "2026 Picks: Why Ozempic keeps wowing the world",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-daily/2026-picks-why-ozempic-keeps-wowing-the-world/107408030",
+   "audio": "https://traffic.megaphone.fm/TECO4276691579.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fmegaphone-images.spotifycdn.com%2Fpodcasts%2Fcef5760a-0463-11f2-ad6b-fb99fe3f67d3%2Fimage%2Fac2851a13de79e072ded25c594a66fb7.jpg%3Fmax-w%3D3000%26max-h%3D3000%26fit%3Dcrop%26auto%3Dformat%2Ccompress&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-31",
+   "minutes": 15,
    "level": "C1",
    "accent": "AU",
-   "desc": "Relatively cheap EVs from China are increasingly seen on Australian roads. &nbsp; But you won’t find many in the US, because of&nbsp;hefty tariffs and bans due to national security concerns.&nbsp; Now Swedish based, but Chinese owned Polestar is set to stop…"
+   "desc": "GLP-1&nbsp;drugs were first approved to treat diabetes and then&nbsp;caused a frenzy when it was discovered they were great for&nbsp;weight loss.&nbsp; But now scientists are discovering the drugs that have brand names including Ozempic and Mounjaro might…"
   },
   {
    "source": "Conversations",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
-   "url": "http://go.ted.com/milestaylor",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241bb0da3f9ce27dbb720c/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797528773842-98a04253-4177-4744-99fb-f4b90b152462.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-30",
-   "minutes": 22,
+   "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+   "url": "http://go.ted.com/alexrosenthal26",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241d524a4890356c910f50/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797528943491-3129a28f-b3a1-4771-b66a-528524e8cd1f.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-31",
+   "minutes": 10,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life. Drawing on his experience inside government and living the consequences of speaking…"
+   "desc": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and many others), the answer is: absolutely nothing. Exploring the fascinating science…"
   },
   {
    "source": "SBS Learn English",
