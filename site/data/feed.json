@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:49:50.375Z",
+ "updatedAt": "2026-12-30T09:39:40.206Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -17,15 +17,15 @@
   {
    "source": "Conversations",
    "kind": "listen",
-   "title": "Encore: The star playwright with a war written on her body",
-   "url": "https://www.abc.net.au/listen/programs/conversations/kate-mulvany-actor-playwright-richard-iii-shakespeare-stage/107265734",
-   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/m7.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9040461aa3cc84d80ddf6f759f1f3d0d.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
-   "date": "2026-12-29",
-   "minutes": 46,
+   "title": "How your imagination really works will blow your mind",
+   "url": "https://www.abc.net.au/listen/programs/conversations/roger-koenig-neuroscience-imagination-visualising/107265736",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/if.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe1a97ec78dec52114a0cecc4d1d29513.png%3Fsrc&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "date": "2026-12-30",
+   "minutes": 48,
    "level": "C1",
    "accent": "AU",
-   "desc": "Kate Mulvany was born with cancer, caused by her Dad's exposure to Agent Orange in the Vietnam War but in hospital she discovered a creative spark. She has since written more than 35 plays. (CW: mentions suicide; please take care when listening) Kate is an…"
+   "desc": "What Dr Roger Koenig has uncovered about how our brains imagine and conjure visual images might blow your mind and change your understanding about brains and creativity. Roger is a neuroscientist at the forefront of the effort to understand how humans use…"
   },
   {
    "source": "TED Talks Daily",
