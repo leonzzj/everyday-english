@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:48:00.051Z",
+ "updatedAt": "2027-01-01T09:57:53.978Z",
  "items": [
   {
    "source": "ABC News Daily",
@@ -30,15 +30,15 @@
   {
    "source": "TED Talks Daily",
    "kind": "listen",
-   "title": "How I set myself free | Keke Palmer (re-release)",
-   "url": "http://go.ted.com/kekepalmer",
-   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241f2e4a4890356c910f51/media.mp3",
-   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797529566272-e3af5384-b790-4217-a7e2-e73caf7c3c5d.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
+   "title": "Sitting all day is killing you — here's what to do about it | Manoush Zomorodi (re-release)",
+   "url": "http://go.ted.com/manoushzomorodi26",
+   "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f527a69a9a3f69cd1ed/media.mp3",
+   "image": "https://wsrv.nl/?url=https%3A%2F%2Fassets.pippa.io%2Fshows%2F67587e77c705e441797aff96%2F1797623647541-d933e0cc-4040-4976-9972-9011945cbf6e.jpeg&w=480&h=480&fit=cover&we&output=webp&q=80",
    "date": "2027-01-01",
-   "minutes": 19,
+   "minutes": 13,
    "level": "B2–C1",
    "accent": "Mixed",
-   "desc": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very thing keeping her trapped. In this powerful talk, she unpacks the hidden cost of…"
+   "desc": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains how tech habits (including sitting all day) affect your physical health, from…"
   },
   {
    "source": "SBS Learn English",
